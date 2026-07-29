@@ -1,726 +1,474 @@
-# game/code/d08/extended/d08s09.rpy:37
-translate korean d08s09_445aec41:
+# game/code/d08/d08s08.rpy:4
+translate korean d08s08_e8de1932:
 
-    # "02:30 PM"
-    "오후 02:30"
+    # "01:30 PM"
+    "오후 01:30"
 
-# game/code/d08/extended/d08s09.rpy:43
-translate korean d08s09_bfbfe28c:
+# game/code/d08/d08s08.rpy:9
+translate korean d08s08_04c732d3:
 
-    # mc "This seems weird...{w} When AmRose lived here I always just walked in rather than knocking."
-    mc "이거 기분이 좀 이상하네...{w} 앰로즈가 여기에 살았을 땐 문 두드릴 생각도 안 하고 바로 들어갔는데."
+    # mct "What am I going to tell Lydia?"
+    mct "리디아에게 어떻게 말하지?"
 
-# game/code/d08/extended/d08s09.rpy:46
-translate korean d08s09_605e1af7:
+# game/code/d08/d08s08.rpy:11
+translate korean d08s08_3098df80:
 
-    # "*Knock knock*"
-    "*똑 똑*"
+    # mct "\"Hi... I'm kinda, sorta your boyfriend, but I gotta be able to boink anything to win a million dollars.\""
+    mct "\"안녕... 난 뭐랄까, 네 남자 친구 같은 건데, 백만 달러를 따려면 닥치는 대로 누구하고든 떡을 쳐야 해.\""
 
-# game/code/d08/extended/d08s09.rpy:49
-translate korean d08s09_83cbdbe2:
+# game/code/d08/d08s08.rpy:13
+translate korean d08s08_79de6eca:
 
-    # jf "Hey, that was fast... I'll unlock the door, but please wait a minute before you come in.{w}.. Or count to three or something."
-    jf "안녕, 빨리 왔네... 문 열게, 그런데 들어오기 전에 잠깐 기다려 줘.{w}.. 아니다. 셋까지 세. 아님 다른 걸 세구."
+    # mct "\"Hi... I'm kinda sorta your boyfriend, but I'll boink anything I can.\""
+    mct "\"안녕... 난 말하자면, 일종의 네 남자 친구 같은 건데, 할 수 있는 상대라면 누구하고든 떡을 칠 거야.\""
 
-# game/code/d08/extended/d08s09.rpy:51
-translate korean d08s09_9959197d:
+# game/code/d08/d08s08.rpy:14
+translate korean d08s08_553cc969:
 
-    # mct "This is one strange chick."
-    mct "얜 좀 이상한 애라니까."
+    # mct "\"I'd stop if I could, but I'm being blackmailed into playing this sex game.\""
+    mct "\"멈출 수 있다면 멈추겠지만, 협박을 받고 있어서 이 섹스 게임을 해야 돼.\""
 
-# game/code/d08/extended/d08s09.rpy:53
-translate korean d08s09_00dd2458:
+# game/code/d08/d08s08.rpy:16
+translate korean d08s08_4ce5619c:
 
-    # mc "Okay.{w=0.7}.. One.{w=0.7}.. Two.{w=0.7}.. Three..."
-    mc "알겠어.{w=0.7}.. 하나.{w=0.7}.. 둘.{w=0.7}.. 셋..."
+    # mct "\"I can't tell you about the blackmail, because it's a photo of you and my dick.\""
+    mct "\"무슨 협박인지에 관해선 말할 수 없어. 너랑 내 좆이 찍힌 사진 때문에.\""
 
-# game/code/d08/extended/d08s09.rpy:57
-translate korean d08s09_7839b193:
+# game/code/d08/d08s08.rpy:20
+translate korean d08s08_6277b9cc:
 
-    # jf "Please shut the door behind you and don't turn on the lights!"
-    jf "네 뒤에 있는 문은 닫아 줘 그리고 불은 켜지 마!"
+    # mct "Oh good. Here comes the \"Captain of the SS Nude\" with the codes."
+    mct "오, 세상에. 암호를 들고 \"노출호의 함장\"께서 오시는군."
 
-# game/code/d08/extended/d08s09.rpy:65
-translate korean replay_d08s09_c6e37160:
+# game/code/d08/d08s08.rpy:23
+translate korean d08s08_db500228:
 
-    # mc "Uhhh... Jessie?"
-    mc "어어어어... 제시?"
+    # mct "How are we going to do this exchange discreetly?"
+    mct "하나와 어떻게 하면 이걸 눈에 띄지 않게 주고받지?"
 
-# game/code/d08/extended/d08s09.rpy:68
-translate korean replay_d08s09_ea71cb25:
+# game/code/d08/d08s08.rpy:26
+translate korean d08s08_9377478e:
 
-    # jf "FOOL!!! WHO HAS FALLEN INTO THE TRAP OF RKIL DVORKA?!"
-    jf "어리석구나!!! 킬 드보카의 함정에 빠진 너의 이름은 무엇이냐?!"
+    # mct "I wonder what she has in mind."
+    mct "하나는 무슨 방법을 생각해 둔 걸까."
 
-# game/code/d08/extended/d08s09.rpy:71
-translate korean replay_d08s09_acb4aa2d:
+# game/code/d08/d08s08.rpy:33
+translate korean d08s08_90a7bc8e:
 
-    # mc "...IT IS I, [mcname] The DEFILER!"
-    mc "...그러니까 난, 더럽히는 자 [mcname]!"
+    # mct "Hm-m-m. She just dropped it."
+    mct "흐-으-음. 방금 떨어뜨렸네."
 
-# game/code/d08/extended/d08s09.rpy:74
-translate korean replay_d08s09_24767480:
+# game/code/d08/d08s08.rpy:37
+translate korean d08s08_fbea7e49:
 
-    # mc "I'VE COME TO SPRING YOUR TRAP AND LOCK YOU IN THE GIEDIAN FUCK PITS WHERE YOU BELONG!"
-    mc "난 네 함정에서 빠져나왔다. 그리고 넌 기디언의 사창굴에 갖혔다! 너에게 어울리는 곳이구나."
+    # mct "I guess that works."
+    mct "괜찮은 거 같은데."
 
-# game/code/d08/extended/d08s09.rpy:75
-translate korean replay_d08s09_3598fd55:
+# game/code/d08/d08s08.rpy:46
+translate korean d08s08_f31b480d:
 
-    # mct "I'll flip on the lights real quick and before her eyes adjust and just fuckin' bum rush her."
-    mct "제시 눈이 적응하기 전에 진짜 빠르게 불을 켜고 내가 맡은 놈이 달려드는 거야."
+    # mct "Feeling like Bond... {w}[mcname] Bond!"
+    mct "본드 같은 느낌이야... {w}[mcname] 본드!"
 
-# game/code/d08/extended/d08s09.rpy:84
-translate korean replay_d08s09_cda14353:
+# game/code/d08/d08s08.rpy:48
+translate korean d08s08_cd3c7bd4:
 
-    # jf "Giedian fu..."
-    jf "기디언의 사..."
+    # mct "Alright, let's get you back to my dorm and try one of these passwords."
+    mct "좋아, 기숙사에 돌아가서 비밀번호 하나 확인해 보자."
 
-# game/code/d08/extended/d08s09.rpy:88
-translate korean replay_d08s09_d5b914bf:
+# game/code/d08/d08s08.rpy:55
+translate korean d08s08_ae5c4de9:
 
-    # mc "HA, HA! I didn't think the great Rkil Dvorka could be so easily captured."
-    mc "하, 하! 위대한 킬 드보카가 이렇게 사로잡힐 줄이야."
+    # mct "Good, good. Pete's not here."
+    mct "좋아, 좋아. 피트는 없군."
 
-# game/code/d08/extended/d08s09.rpy:91
-translate korean replay_d08s09_be917f4b:
+# game/code/d08/d08s08.rpy:57
+translate korean d08s08_f63add58:
 
-    # jf "HA... you OAF! I am not Rkil Dvorka! I am merely her apprentice, Mirim Arotsu!"
-    jf "하... 바보 녀석! 난 킬 드보카가 아냐! 그 분의 제자인, 미림 아로츠다!"
+    # mct "I mean, Pete's almost never here, but still..."
+    mct "뭐, 피트는 거의 항상 없긴 하지만, 그래도..."
 
-# game/code/d08/extended/d08s09.rpy:94
-translate korean replay_d08s09_032e2b63:
+# game/code/d08/d08s08.rpy:59
+translate korean d08s08_c238b9f2:
 
-    # mc "No matter! I shall just have to settle for her apprentice!"
-    mc "상관없다! 아쉽지만 그 제자로 만족해야겠구나!"
+    # mct "Alright, username \"pfbutler\" and..."
+    mct "그래, 이용자명 \"pfbutler\" 그리고..."
 
-# game/code/d08/extended/d08s09.rpy:99
-translate korean replay_d08s09_0a61c394:
+# game/code/d08/d08s08.rpy:61
+translate korean d08s08_a157263a:
 
-    # mc "How the fuck do you get into this thing?"
-    mc "네년이 어떻게 이것을 손에 넣게 되었지?"
+    # mct "The first password I shall try is..."
+    mct "처음으로 넣어 볼 비밀번호는..."
 
-# game/code/d08/extended/d08s09.rpy:100
-translate korean replay_d08s09_cc3e0617:
+# game/code/d08/d08s08.rpy:65
+translate korean d08s08_5e053c9c:
 
-    # jf "HA... You fool! Do you know nothing? The Laxicore mesh is bonded to my skin! HA HA!"
-    jf "하... 바보 같기는! 아무것도 모르고 있지? 렉시코어 망은 내 피부에 붙어 있다! 하 하!"
+    # mct "\"iluvbella\""
+    mct "\"iluvbella\""
 
-# game/code/d08/extended/d08s09.rpy:101
-translate korean replay_d08s09_67cd26ba:
+# game/code/d08/d08s08.rpy:70
+translate korean d08s08_660ab639:
 
-    # mc "You fucking kidding me? What happens when you gotta pee?"
-    mc "씨발 농담이지? 오줌 쌀 때는 어떻게 하고?"
+    # mct "Who the fuck is Bella? And why would Pete be in love with her?"
+    mct "씨발 벨라는 또 누구야? 그리고 피트 녀석이 왜 걔랑 사랑에 빠진 건데?"
 
-# game/code/d08/extended/d08s09.rpy:102
-translate korean replay_d08s09_81f83e2b:
+# game/code/d08/d08s08.rpy:71
+translate korean d08s08_4478f179:
 
-    # jf "Our Technology is superior! Our suit takes our waste and turns it into water and nutrients that are absorbed back into our bodies!"
-    jf "우리의 기술은 우월하다! 우리의 옷은 노폐물을 취해 물과 영양분으로 바꾸고 다시 몸으로 흡수되게 한다!"
+    # mct "That's so weird. Pete's too much of a perverteer to be in love with anyone."
+    mct "이거 이상하네. 피트는 너무 심한 변태라 누구를 사랑할 리가 없는데."
 
-# game/code/d08/extended/d08s09.rpy:105
-translate korean replay_d08s09_ba8808b6:
+# game/code/d08/d08s08.rpy:73
+translate korean d08s08_b663e7ad:
 
-    # mc "Wait, what? You just pee in your suit?"
-    mc "잠깐만, 뭐야? 너 지금 그 옷 입고 오줌 싼 거야?"
+    # mct "Maybe that's just one of his secrets, like what the \"F.\" stands for in his middle name."
+    mct "이건 여러 비밀 중 하나일 수도 있어, 피트의 중간 이름에 든 \"F.\"가 무엇의 약자인지 같은 비밀 말이야."
 
-# game/code/d08/extended/d08s09.rpy:106
-translate korean replay_d08s09_c90d33a0:
+# game/code/d08/d08s08.rpy:82
+translate korean d08s08_0c437da8:
 
-    # jf "Of course you idiot."
-    jf "당연하지 등신 녀석."
+    # mct "I wonder..."
+    mct "궁금한데..."
 
-# game/code/d08/extended/d08s09.rpy:107
-translate korean replay_d08s09_32b5be8f:
+# game/code/d08/d08s08.rpy:88
+translate korean d08s08_bad6a234:
 
-    # mc "Well, if it's nutrients your body craves, Mirim Arotsu, it is nutrients you shall have! Kneel before me!"
-    mc "흠, 네 몸이 갈망하는 영양분이 이것이냐, 미림 아로츠, 그럼 받아들여라! 내 앞에 무릎 꿇어라!"
+    # pb "Uh, dude... what the hell are you doing in my chair?"
+    pb "어, 새꺄... 씨발 너 내 의자에서 뭐 하는 거야?"
 
-# game/code/d08/extended/d08s09.rpy:110
-translate korean replay_d08s09_715d78cc:
+# game/code/d08/d08s08.rpy:92
+translate korean d08s08_5a83f1cf:
 
-    # jf "By the immortal gods! You're dual wielding!"
-    jf "불멸의 신들이시여! 넌 두 개의 검을 다루는구나!"
+    # mc "Huh? Oh, hey Pete. I didn't see you come in."
+    mc "허? 아, 안녕 피트. 너 오는 걸 못 봤네."
 
-# game/code/d08/extended/d08s09.rpy:112
-translate korean replay_d08s09_c6c6ccd4:
+# game/code/d08/d08s08.rpy:95
+translate korean d08s08_61a1de50:
 
-    # jf "This is so fucking hot, get out your camera and takes some pictures!"
-    jf "아, 존나 꼴려. 네 걸로 사진 몇 장 찍으라구!"
+    # pb "DUDE! Are you jerking off on my shit?!"
+    pb "새꺄! 너 내 의자에서 딸 치고 있었냐?!"
 
-# game/code/d08/extended/d08s09.rpy:192
-translate korean replay_d08s09_1e7beb71:
+# game/code/d08/d08s08.rpy:98
+translate korean d08s08_742fc993:
 
-    # jf "Did you just cum down my throat? I didn't even taste it!"
-    jf "방금 내 목 안에 싼 거야? 난 맛도 못 봤네!"
+    # mc "Wups! Sorry, got a little carried away."
+    mc "이런! 미안, 좀 넋이 나가 있었네."
 
-# game/code/d08/extended/d08s09.rpy:194
-translate korean replay_d08s09_b5e501a3:
+# game/code/d08/d08s08.rpy:99
+translate korean d08s08_f248cc81:
 
-    # mc "Did you want to taste it?"
-    mc "맛보고 싶었어?"
+    # mc "I had this idea... Would I get points for jerking off while spinning?"
+    mc "이런 생각을 했거든... 의자에서 돌면서 딸 치는 걸로도 점수를 받을 수 있을까?"
 
-# game/code/d08/extended/d08s09.rpy:195
-translate korean replay_d08s09_195f54ba:
+# game/code/d08/d08s08.rpy:102
+translate korean d08s08_faa87c46:
 
-    # jf "Probably? I don't know.{w}.. Yeah!"
-    jf "아마도? 모르겠어.{w}.. 응!"
+    # mc "And my chair doesn't spin! So I had to use yours..."
+    mc "그런데 내 의자는 안 돌잖아! 그래서 네 걸 쓰려고..."
 
-# game/code/d08/extended/d08s09.rpy:196
-translate korean replay_d08s09_f7cca815:
+# game/code/d08/d08s08.rpy:105
+translate korean d08s08_d8c25734:
 
-    # mc "We can do that next time."
-    mc "그럼 다음에 맛보면 되지."
+    # pb "Uhhh... sure."
+    pb "허어어어... 그랬냐."
 
-# game/code/d08/extended/d08s09.rpy:197
-translate korean replay_d08s09_46a4e279:
+# game/code/d08/d08s08.rpy:108
+translate korean d08s08_5a3db579:
 
-    # jf "Okay!"
-    jf "좋아!"
+    # mc "So, what happened to you yesterday? No fun and sun?"
+    mc "그렇지, 어제 무슨 일이 있었던 거야? 재미도 놓치고 해변의 햇볕도 놓친 거냐?"
 
-# game/code/d08/extended/d08s09.rpy:204
-translate korean replay_d08s09_f4ee5460:
+# game/code/d08/d08s08.rpy:111
+translate korean d08s08_dbe9aa63:
 
-    # jf "That was surprisingly enjoyable."
-    jf "정말 놀라울 정도로 즐거웠어."
+    # pb "No... {w}fuck! I missed the kayaking competition?"
+    pb "맞아... {w}씨발! 내가 카약 경기를 놓친 거야?"
 
-# game/code/d08/extended/d08s09.rpy:210
-translate korean replay_d08s09_1006bf7b:
+# game/code/d08/d08s08.rpy:114
+translate korean d08s08_3766bf92:
 
-    # mc "Did I tell you that you are looking out-fucking-standing. Maybe when I have more time, we can play more Star Wars or whatever together..."
-    mc "내가 분장이 쩔었다고 말했나. 시간이 좀 있었으면, 우리 같이 스타워즈든 뭐든 할 수 있을 텐데..."
+    # mc "Dude... you missed the unofficial start to summer!"
+    mc "짜식아... 너 여름의 비공식적인 시작을 놓친 거라고!"
 
-# game/code/d08/extended/d08s09.rpy:212
-translate korean replay_d08s09_2c7e8781:
+# game/code/d08/d08s08.rpy:116
+translate korean d08s08_83ef92bf:
 
-    # jf "You know, cosplay isn't a game, per se. Also, it's usually not full contact. Even Larpers don't tackle each other."
-    jf "있지, 코스프레 그 자체는 게임이 아냐. 또, 보통은 신체 접촉도 안 되고. 현실 롤플레잉을 하는 사람들도 서로 넘어뜨리는 건 안 해."
+    # pb "Damn, now I'm even more pissed at that bitch."
+    pb "망할, 이제 그 썅년한테 화가 나네."
 
-# game/code/d08/extended/d08s09.rpy:214
-translate korean replay_d08s09_91d72008:
+# game/code/d08/d08s08.rpy:118
+translate korean d08s08_128e17ce:
 
-    # mc "Oops? I just saw an opportunity and took it. {w}Is the costume okay?"
-    mc "이런? 그냥 기회를 보고 취한 것 뿐이었는데. {w}의상은 괜찮아?"
+    # mc "Oh yeah, you went after Samiya, right?"
+    mc "아, 맞다. 너 사미야 찾고 있었냐?"
 
-# game/code/d08/extended/d08s09.rpy:217
-translate korean replay_d08s09_35e309ee:
+# game/code/d08/d08s08.rpy:121
+translate korean d08s08_4b815a81:
 
-    # jf "I think it's fine, but it's not really mine. I was just testing it out."
-    jf "괜찮은 거 같아. 그런데 이 의상은 사실은 내 게 아냐. 시착해 보고 있었어."
+    # pb "Yeah... about that..."
+    pb "그렇지... 그 건 말인데..."
 
-# game/code/d08/extended/d08s09.rpy:218
-translate korean replay_d08s09_f74c6248:
+# game/code/d08/d08s08.rpy:124
+translate korean d08s08_7d010a14:
 
-    # jf "But a guy from Belgium who had seen my stuff online commissioned the suit... said it was for his girlfriend."
-    jf "벨기에에 사는 어떤 남자가 인터넷에서 내 자료를 보고는 이 의상을 의뢰했어... 말로는 자기 여자 친구를 위한 옷이라구 하더라."
+    # mc "What happened?"
+    mc "무슨 일 있었어?"
 
-# game/code/d08/extended/d08s09.rpy:221
-translate korean replay_d08s09_caca7e3b:
+# game/code/d08/d08s08.rpy:126
+translate korean d08s08_7a98fd7a:
 
-    # mc "Oh... How much are you gonna get for the suit?"
-    mc "아... 이 의상에 얼마 받는데?"
+    # pb "Well..."
+    pb "흠..."
 
-# game/code/d08/extended/d08s09.rpy:222
-translate korean replay_d08s09_c84ee45a:
+# game/code/d08/d08s08.rpy:127
+translate korean d08s08_f0c6499a:
 
-    # jf "We agreed up front. It is $3K for the complete costume - outfit, boots and Light sword."
-    jf "선불로 받았어. 전부에 삼 천 달러. 의상, 신발, 광선검 포함으로."
+    # pb "I don't know where to begin."
+    pb "어디부터 시작해야 할지 모르겠네."
 
-# game/code/d08/extended/d08s09.rpy:225
-translate korean replay_d08s09_65c7376f:
+# game/code/d08/d08s08.rpy:130
+translate korean d08s08_b46e9e80:
 
-    # mc "Holy Shit! That is some bank! Awesome!"
-    mc "세상에! 엄청난 돈인데! 쩐다!"
+    # mc "Well, try from the beginning. When did you wake up yesterday?"
+    mc "글쎄다, 처음부터 해 봐. 어제 언제 일어났냐?"
 
-# game/code/d08/extended/d08s09.rpy:227
-translate korean replay_d08s09_2fb33105:
+# game/code/d08/d08s08.rpy:133
+translate korean d08s08_b1569257:
 
-    # jf "Not really... I undercharged on this one. But that is my fault as I wasn't familiar what all the costs would be."
-    jf "실은 아냐... 적게 받은 거야. 비용 어림에 익숙치 않아서 이렇게 된 거니까. 내 잘못이지만."
+    # pb "Okay. So, I woke up late. I thought to myself, \"Where did I meet Samiya last night?\""
+    pb "좋아. 그래 늦게 일어났지. 마음 속으로, \"사미야랑 어젯밤에 어디에서 만났더라?\"라는 생각을 하면서 말이지."
 
-# game/code/d08/extended/d08s09.rpy:230
-translate korean replay_d08s09_337436e1:
+# game/code/d08/d08s08.rpy:134
+translate korean d08s08_169eaddc:
 
-    # mc "Undercharged? How much did all the stuff for it cost?"
-    mc "적게 받았다구? 전부 얼마나 들었는데?"
+    # pb "I had been over at Dahlia's and was coming back from the toilet when I met Samiya, so I figured they knew each other."
+    pb "달리아 방에 들렀다가 화장실에서 돌아오는 길에 사미야를 만났거든. 그래서 둘이 아는 사이겠거니 생각했지."
 
-# game/code/d08/extended/d08s09.rpy:231
-translate korean replay_d08s09_e477c1b6:
+# game/code/d08/d08s08.rpy:136
+translate korean d08s08_db8c3f5e:
 
-    # jf "Well, I couldn't make the boots, so I had to buy them from another maker, and that was $800 for the pair."
-    jf "음, 신발은 못 만드니까, 다른 제작자로부터 사야 했어, 그래서 이 한 켤레에 팔백 달러."
+    # mc "I'm pretty sure that Dahlia hates Samiya."
+    mc "내가 알기로 달리아는 사미야를 엄청 싫어해."
 
-# game/code/d08/extended/d08s09.rpy:232
-translate korean replay_d08s09_154edb50:
+# game/code/d08/d08s08.rpy:139
+translate korean d08s08_4f38a989:
 
-    # jf "I probably have another $500 in materials and hardware. The light sword is from a specialty maker on the east coast. Charges $750 for a light up sword with sound chip. $300 for other materials."
-    jf "재료와 장비에 또 오백 달러 정도. 광선검은 동부에 사는 특수 제작자에게 구했어. 소리도 나고 불도 들어오는 광선검 비용으로 칠백 오십 달러. 다른 재료에 삼백 달러."
+    # pb "Really? I guess that explains a few things."
+    pb "그랬냐? 그러면 말이 되네."
 
-# game/code/d08/extended/d08s09.rpy:235
-translate korean replay_d08s09_5393e073:
+# game/code/d08/d08s08.rpy:140
+translate korean d08s08_997e8b7f:
 
-    # mc "Oh shit...yeah, well that is like $2300 in cost! How long did it take you to make?"
-    mc "와 젠장...그래, 그러면 비용으로 벌써 이천 삼백 달러잖아! 만드는데 시간은 얼마나 들었어?"
+    # pb "Anyway, so I called Dahlia and asked where Samiya could be. She said something about a SugarDaddy and gave me the address."
+    pb "어쨌든, 그래서 달리아한테 전화해서 사미야가 있을 만한 곳을 물어봤지. 스폰서 같은 걸 이야기하더니 나한테 주소를 줬어."
 
-# game/code/d08/extended/d08s09.rpy:236
-translate korean replay_d08s09_6fbe7637:
+# game/code/d08/d08s08.rpy:141
+translate korean d08s08_deb64b11:
 
-    # jf "I have put almost 80 hours into the construction, not counting research and..."
-    jf "제작에 거의 80시간, 조사에 든 시간은 빼고..."
+    # pb "It was over in this super rich community."
+    pb "엄청 부자 동네 주소더라."
 
-# game/code/d08/extended/d08s09.rpy:237
-translate korean replay_d08s09_eae1129f:
+# game/code/d08/d08s08.rpy:144
+translate korean d08s08_1b0ffc09:
 
-    # mc "Yeah, right, that's less than $9 bucks an hour for your time. I see your point."
-    mc "그럼, 그렇지, 한 시간에 9달러도 받지 못했다는 거잖아. 네 말이 맞네."
+    # mc "What, someplace like Madison Estates?"
+    mc "뭐, 매디슨 지구 같은 곳이야?"
 
-# game/code/d08/extended/d08s09.rpy:238
-translate korean replay_d08s09_70c74f64:
+# game/code/d08/d08s08.rpy:147
+translate korean d08s08_5356f74a:
 
-    # mc "How do you know it will even fit his girlfriend?"
-    mc "이 옷이 그 남자 여자 친구한테 맞을지는 어떻게 아는 거야?"
+    # pb "Madison Estates? Yeah, that was it. You know people there?"
+    pb "매디슨 지구? 그래, 바로 거기였어. 거기에 사는 사람 아냐?"
 
-# game/code/d08/extended/d08s09.rpy:241
-translate korean replay_d08s09_32f58415:
+# game/code/d08/d08s08.rpy:148
+translate korean d08s08_98605955:
 
-    # jf "Well, it’s complicated. See, I don't really think he has a girlfriend."
-    jf "흠, 좀 복잡한 문젠데. 있지, 사실 그 남자한테 여자 친구는 없을 거야."
+    # mc "The Mayor lives there. It's like a private neighborhood for the ridiculously wealthy."
+    mc "시장이 거기 살잖아. 엄청난 부자 전용 동네 같은 곳이라고."
 
-# game/code/d08/extended/d08s09.rpy:243
-translate korean replay_d08s09_fe7c242f:
+# game/code/d08/d08s08.rpy:149
+translate korean d08s08_01adb396:
 
-    # mc "What do you mean...?"
-    mc "무슨 소리야...?"
+    # mc "Don't tell me..."
+    mc "그러면..."
 
-# game/code/d08/extended/d08s09.rpy:244
-translate korean replay_d08s09_d266f21f:
+# game/code/d08/d08s08.rpy:151
+translate korean d08s08_5ef7aab8:
 
-    # jf "You know how some guys have a used underwear fetish and they spend big money to get girls' panties?"
-    jf "입었던 속옷에 대한 성벽을 가지고 있는 사람들이 있잖아. 그리고 그런 성벽이 있는 사람은 여자 팬티에 큰 돈을 쓰잖아?"
+    # pb "I didn't know that. I just got as far as the gate where I ran into some security guards."
+    pb "난 몰랐지. 정문 입구까지 갔다가 경비원들이랑 마주쳤거든."
 
-# game/code/d08/extended/d08s09.rpy:245
-translate korean replay_d08s09_84f16542:
+# game/code/d08/d08s08.rpy:152
+translate korean d08s08_8c44193d:
 
-    # mc "Okay..."
-    mc "그렇지..."
+    # pb "I told them the address I was going to and they started calling someone. Samiya picked up the phone."
+    pb "내가 가려던 주소를 말하자 경비들이 누군가에게 전화했어. 사미야가 전화를 받았어."
 
-# game/code/d08/extended/d08s09.rpy:247
-translate korean replay_d08s09_cbdd5c3f:
+# game/code/d08/d08s08.rpy:153
+translate korean d08s08_20dcd295:
 
-    # jf "A lot of these guys have a thing for the girls in comics, superhero movies, games...whatever"
-    jf "만화나, 슈퍼 히어로 영화, 게임... 이런 거에 나오는 여자를 엄청 좋아하는 사람도 있고."
+    # pb "It was on speakerphone. I tried to talk, but that fucking bitch!"
+    pb "스피커폰으로 말야. 말을 하려고 했는데, 그 썅년이!"
 
-# game/code/d08/extended/d08s09.rpy:248
-translate korean replay_d08s09_bdce355a:
+# game/code/d08/d08s08.rpy:156
+translate korean d08s08_d78b1b98:
 
-    # jf "And they get off on pictures of girls wearing the costumes. Their holy grail though is to actually get a costume worn by a \"real\" girl."
-    jf "그런 사람들은 그 의상을 입은 여자에게 흥분하는 거야. \"진짜\" 여자가 입은 의상이 그 사람들에겐 일종의 성배 같은 거지."
+    # mc "Woah, woah, woah. Take it easy."
+    mc "워, 워, 워. 진정해."
 
-# game/code/d08/extended/d08s09.rpy:250
-translate korean replay_d08s09_45943ecf:
+# game/code/d08/d08s08.rpy:159
+translate korean d08s08_c6f1be1f:
 
-    # mc "No shit? So you are saying these guys get off, jerk off to holding a costume you were wearing while looking at a picture of you wearing it?"
-    mc "장난 아닌데? 그럼 그 녀석들이 네가 입은 의상을 구해서, 네가 입은 사진을 보며 흥분을 하곤, 딸을 친다는 소리야?"
+    # pb "She said she didn't know me. So, I was like, \"WTF Girl? We fucked last night!\""
+    pb "그년이 나를 모른다고 말하는 거야. 그래서 이렇게 씨부렸지, \"뭐라고 씨발? 우리 어젯밤에 떡 쳤잖아!\""
 
-# game/code/d08/extended/d08s09.rpy:252
-translate korean replay_d08s09_ebafc7f4:
+# game/code/d08/d08s08.rpy:160
+translate korean d08s08_1d37e230:
 
-    # jf "Pretty much... Except they like to try to smell it, lick the crotch, and other stuff..."
-    jf "그렇다고 할 수 있지... 냄새도 맡아 보고, 가랑이에 닿았던 부분을 핥고, 다른 짓도 하겠지만..."
+    # pb "She called me a pervert and told me to get out of here. So then security tried to walk me away."
+    pb "나보고 변태라고 하더니 꺼지라고 하더라고. 그다음엔 경비가 날 내보내려고 했지."
 
-# game/code/d08/extended/d08s09.rpy:253
-translate korean replay_d08s09_277e660b:
+# game/code/d08/d08s08.rpy:161
+translate korean d08s08_6679db26:
 
-    # mc "Huh. That's weird, but not the weirdest thing I've ever heard of."
-    mc "허. 그건 이상하네. 이상하다고 하면 더 이상한 일도 많겠지만."
+    # mc "So, that's it?"
+    mc "그래서 그게 다야?"
 
-# game/code/d08/extended/d08s09.rpy:258
-translate korean replay_d08s09_a3b2e6f3:
+# game/code/d08/d08s08.rpy:162
+translate korean d08s08_e2e94d37:
 
-    # mc "So you think the guy that wants this suit is the same?"
-    mc "그래서 넌 이 의상을 원하는 남자도 그런 부류라고 생각한다는 거네?"
+    # pb "No... that's not fucking it! I started to say something, but the moment I said her name both security guards drew their guns!"
+    pb "아니, 씨발, 그게 다가 아니야! 무슨 말을 하려고 했는데, 사미야 이름을 말하니까 경비 둘이 총을 뽑잖냐!"
 
-# game/code/d08/extended/d08s09.rpy:260
-translate korean replay_d08s09_3a942c9f:
+# game/code/d08/d08s08.rpy:165
+translate korean d08s08_d8fe9612:
 
-    # jf "Pretty much. All I have to do now is take a couple of pics of me in the suit and ship it out... done!"
-    jf "그럴 가능성이 높아. 이제 내가 해야 할 일은 의상을 입고 사진 몇 장 찍고 의상을 보내는 거야... 그럼 끝!"
+    # mc "WTF?"
+    mc "뭐라고 세상에 씨발?"
 
-# game/code/d08/extended/d08s09.rpy:262
-translate korean replay_d08s09_60c65bb7:
+# game/code/d08/d08s08.rpy:168
+translate korean d08s08_bc38e599:
 
-    # mc "Wait.. a minute... hold on. You haven't sent him pictures of you in the suit yet?"
-    mc "잠깐.. 잠깐만... 있어 봐. 그 의상 입은 사진을 아직 안 보냈던 거야?"
+    # pb "Then some man's voice came over the speaker phone and ordered them to get rid of me!"
+    pb "그리고 스피커폰에서 어떤 남자 목소리가 들리는데, 경비한테 날 제거하라고 명령을 하는 거야!"
 
-# game/code/d08/extended/d08s09.rpy:264
-translate korean replay_d08s09_c8f95901:
+# game/code/d08/d08s08.rpy:171
+translate korean d08s08_2fd2d602:
 
-    # jf "No... I just finished it right before I called you. As a matter of fact, you can help me. Would you take the pictures?"
-    jf "응... 네가 오기 직전에 완성했어. 사실은, 네가 날 도와줘야 끝나. 사진 찍어 줄 수 있어?"
+    # mc "Whoa."
+    mc "와."
 
-# game/code/d08/extended/d08s09.rpy:266
-translate korean replay_d08s09_8456a741:
+# game/code/d08/d08s08.rpy:174
+translate korean d08s08_593243a6:
 
-    # mc "The business side of my brain is kicking into overdrive.{w} Are you sure he is into this costume kink thing? Smelling you in the suit and all that shit?"
-    mc "내 머릿속의 사업 담당이 폭주하기 시작하는데.{w} 그 사람이 의상 변태짓에 꽂혀 있다고 확신해? 그 의상에서 네 냄새를 맡는다든가 이런저런 짓을 한다든가?"
+    # pb "Yeah, so I didn't stick around to find out what they had in mind. I booked it."
+    pb "그래서 괜히 뻗대다가 총 맞을 일 있냐. 냅다 튀었지."
 
-# game/code/d08/extended/d08s09.rpy:267
-translate korean replay_d08s09_2ab9140f:
+# game/code/d08/d08s08.rpy:175
+translate korean d08s08_e3cdbc1c:
 
-    # jf "I bet you the coffee drink of your choice that he is."
-    jf "아니면 네가 원하는 걸로 커피 한 잔 살 게."
+    # mc "You probably don't want to go back there... like ever."
+    mc "거기 다시 가고 싶진 않겠네... 평생."
 
-# game/code/d08/extended/d08s09.rpy:268
-translate korean replay_d08s09_158fbf49:
+# game/code/d08/d08s08.rpy:178
+translate korean d08s08_1f9a7706:
 
-    # mc "Alright... See if he is online. Text him or email him right now."
-    mc "좋았어... 온라인 상태인지 확인해 봐. 지금 바로 메시지를 보내거나 메일을 보내."
+    # pb "Exactly! I don't have any other ideas for how to get your sister's luggage, though."
+    pb "그렇지! 그런데 네 여동생 짐은 어떻게 찾냐."
 
-# game/code/d08/extended/d08s09.rpy:270
-translate korean replay_d08s09_10cfd855:
+# game/code/d08/d08s08.rpy:180
+translate korean d08s08_1cf92848:
 
-    # jf "Yeah, he's green. Why?"
-    jf "응, 녹색이네. 왜?"
+    # pb "Exactly! I don't have any other ideas for how to get that luggage back, though."
+    pb "그렇지! 그런데 그 짐은 어떻게 찾냐."
 
-# game/code/d08/extended/d08s09.rpy:271
-translate korean replay_d08s09_207ed096:
+# game/code/d08/d08s08.rpy:182
+translate korean d08s08_cba2e169:
 
-    # mc "Tell him you have finished the suit and are ready to ship, you just want to confirm the address."
-    mc "의상 완성했고 보낸다고 말해, 주소 확인차 연락했다고 하고."
+    # mc "Well, I don't want you getting shot over this. Don't go back there."
+    mc "글쎄다. 이 일 때문에 네가 총을 맞는 건 싫네. 거기는 다시 가지 마라."
 
-# game/code/d08/extended/d08s09.rpy:273
-translate korean replay_d08s09_9e5811ea:
+# game/code/d08/d08s08.rpy:185
+translate korean d08s08_b6b19f25:
 
-    # mc "Did you do it?"
-    mc "말했어?"
+    # pb "Sorry, dude. I tried."
+    pb "미안하다. 짜샤. 시도는 했어."
 
-# game/code/d08/extended/d08s09.rpy:276
-translate korean replay_d08s09_e8b6bce4:
+# game/code/d08/d08s08.rpy:186
+translate korean d08s08_91a2952a:
 
-    # jf "Yes. But I already have his address. It's gonna cost $95 just to ship it to Belgium. He is paying of course."
-    jf "응. 그런데 나 주소 가지고 있는데. 벨기에까지 보내는 데만 95달러 들어. 물론 그 사람이 내지만."
+    # mct "He didn't even learn shit from this.{w} Well, maybe..."
+    mct "이 녀석은 이번 일에서 알아낸 건 좆도 없네.{w} 흠, 어쩌면..."
 
-# game/code/d08/extended/d08s09.rpy:278
-translate korean replay_d08s09_ef696c14:
+# game/code/d08/d08s08.rpy:187
+translate korean d08s08_a219675a:
 
-    # jf "He says he wants to see pictures of me in the costume. See I told you!"
-    jf "의상을 입은 내 사진을 보고 싶다고 하네. 봐 말한 대로지!"
+    # pb "Dude, what are you thinking about?"
+    pb "새꺄, 무슨 생각을 하는 거야?"
 
-# game/code/d08/extended/d08s09.rpy:280
-translate korean replay_d08s09_637b8010:
+# game/code/d08/d08s08.rpy:190
+translate korean d08s08_0271b8e6:
 
-    # mc "Great! Give me your phone. I'll take a picture"
-    mc "좋았어! 폰 줘 봐. 사진 찍을 게."
+    # mc "I've got another lead. I'm trying to contact her through one of her friends."
+    mc "다른 실마리가 있어. 걔 친구 한 명을 통해서 연락해 보려고 하거든."
 
-# game/code/d08/extended/d08s09.rpy:283
-translate korean replay_d08s09_d3368a98:
+# game/code/d08/d08s08.rpy:191
+translate korean d08s08_d75430d4:
 
-    # jf "What? No... I've got that photo shoot setup over there, and a nice camera, I am not just gonna take pictures of all my hard work with a crappy cell phone."
-    jf "뭐라구? 안 돼... 저기에 사진 촬영 준비도 해 놨고, 좋은 카메라도 있어, 형편없는 휴대폰 카메라로 힘들게 만든 의상 사진을 찍을 순 없다구."
+    # pb "From what I saw, that girl is only trouble. What kind of person would be friends with that hellspawn?"
+    pb "이제까지의 경험으로 보면, 걘 그냥 골치덩이야. 어떤 인간 종자가 그 악마랑 친구가 되겠냐?"
 
-# game/code/d08/extended/d08s09.rpy:284
-translate korean replay_d08s09_fb0f6a78:
+# game/code/d08/d08s08.rpy:192
+translate korean d08s08_3d69a7dd:
 
-    # mc "Jessie, we gotta be quick. Just trust me here for a minute and give me your phone."
-    mc "제시, 서둘러야 해. 잠깐이면 되니까 날 믿고 폰 줘 봐."
+    # mc "You remember Allison?"
+    mc "앨리슨 기억하냐?"
 
-# game/code/d08/extended/d08s09.rpy:286
-translate korean replay_d08s09_0d64cd69:
+# game/code/d08/d08s08.rpy:193
+translate korean d08s08_964734ef:
 
-    # jf "Trust you? You were supposed to come over today so I could get to know you better."
-    jf "널 믿으라구? 오늘 네가 어떤 사람인지 알아 보려고 너랑 보는 건데."
+    # pb "The foxy redhead from that Fetish Locator party?"
+    pb "페티시 로케이터 파티에 왔던 그 섹시한 빨간 머리 여자?"
 
-# game/code/d08/extended/d08s09.rpy:287
-translate korean replay_d08s09_c3f00249:
+# game/code/d08/d08s08.rpy:195
+translate korean d08s08_64249356:
 
-    # jf "This is my business, my reputation. I can't let you fuck it up in an instant."
-    jf "이건 내 일이야. 내 이름이 걸렸다고. 순식간에 네가 망치게 둘 순 없어."
+    # mc "Yeah, she seems to hang out with Samiya. I'm meeting her this afternoon."
+    mc "응, 사미야랑 같이 놀러 다니나 봐. 오늘 오후에 보려고."
 
-# game/code/d08/extended/d08s09.rpy:288
-translate korean replay_d08s09_d3d62a4c:
+# game/code/d08/d08s08.rpy:198
+translate korean d08s08_be36f5d9:
 
-    # mc "Look, you are already in the red on this project. I think I can help you. I've got an idea..."
-    mc "들어 봐, 이 의상 제작 때문에 이미 적자잖아. 내가 널 도울 수 있을 거야. 좋은 생각이 있거든..."
+    # pb "You want me to come with you? Some intimidating muscle..."
+    pb "나도 같이 갈까? 어깨가 필요하면..."
 
-# game/code/d08/extended/d08s09.rpy:291
-translate korean replay_d08s09_3955f1e0:
+# game/code/d08/d08s08.rpy:200
+translate korean d08s08_432221c3:
 
-    # jf "If you screw this up I will punch you in the dick."
-    jf "망치면 네 좆에 주먹을 날려줄 거야."
+    # mc "Nah. I'm going to try honey rather than vinegar."
+    mc "됐어. 식초보다는 꿀을 좀 써보려고."
 
-# game/code/d08/extended/d08s09.rpy:292
-translate korean replay_d08s09_fa045586:
+# game/code/d08/d08s08.rpy:202
+translate korean d08s08_47f700c6:
 
-    # mc "Agreed. Just, please give me your phone and do what I...I mean, cooperate with me? Please?"
-    mc "동의. 그냥, 나한테 폰 주고 내가...내 말은, 나한테 협력하라고? 제발?"
+    # pb "Huh? Is that some joke about douche?"
+    pb "엉? 식초로 질 세정이라도 한다는 농담이냐?"
 
-# game/code/d08/extended/d08s09.rpy:294
-translate korean replay_d08s09_5d9cdf46:
+# game/code/d08/d08s08.rpy:204
+translate korean d08s08_75967bc9:
 
-    # mc "OK, we want this to look spontaneous, so we are not going to use your photo studio...yet."
-    mc "좋아, 자연스럽게 보여야 하니까, 네 사진관을 이용하진 않을 거야... 아직은."
+    # mc "No, no. You know the expression...{w} never mind."
+    mc "아니, 아닌데. 속담 알잖냐...{w} 됐다."
 
-# game/code/d08/extended/d08s09.rpy:296
-translate korean replay_d08s09_485c5b3f:
+# game/code/d08/d08s08.rpy:206
+translate korean d08s08_331ac6bf:
 
-    # mc "Give me your best \"I'm a baddass sith queen\" pose."
-    mc "최선을 다해서 \"난 터프한 시스 여왕이다\" 자세를 취해 봐."
+    # pb "Alright. Good luck, man."
+    pb "어쨌든. 행운을 빌지, 친구."
 
-# game/code/d08/extended/d08s09.rpy:298
-translate korean replay_d08s09_afe5b0bd:
+# game/code/d08/d08s08.rpy:208
+translate korean d08s08_2fff4bf6:
 
-    # mc "Ok, send him that photo and say, \"Here you go, now please confirm your shipping address\"."
-    mc "좋아, 이 사진을 그 사람한테 보내고, \"여기 사진 있습니다. 이제 배송 주소 확인 바랍니다\"라고 말해."
-
-# game/code/d08/extended/d08s09.rpy:300
-translate korean replay_d08s09_e0ec96d1:
-
-    # mc "Please just do what I asked..."
-    mc "부탁이니까 말한 대로 해 봐..."
-
-# game/code/d08/extended/d08s09.rpy:305
-translate korean replay_d08s09_36534fc1:
-
-    # jf "**Sigh** All right, but that is not how this works."
-    jf "**한숨** 알겠지만, 이렇게 일하는 거 아니라구."
-
-# game/code/d08/extended/d08s09.rpy:307
-translate korean replay_d08s09_c6ceba16:
-
-    # jf "There. Did it. Now what?"
-    jf "자. 했어. 이제 뭐 해?"
-
-# game/code/d08/extended/d08s09.rpy:308
-translate korean replay_d08s09_30d47b7b:
-
-    # mc "Just wait for his response. He paid you already, right?"
-    mc "답장을 기다리면 돼. 돈은 이미 냈다고 했지?"
-
-# game/code/d08/extended/d08s09.rpy:311
-translate korean replay_d08s09_f4d83ad5:
-
-    # jf "Of course! I couldn't have bought all the materials and props if he didn't. That is why my reputation is so important. People trust me to deliver the goods and I do."
-    jf "그래! 선불로 받지 않았으면 재료나 소품은 사지도 못했을 거야. 그래서 내 이름값이 중요한 거라구. 사람들이 날 믿고 돈이나 물품을 보내는 거지. 그리고 난 그 믿음에 부응하고."
-
-# game/code/d08/extended/d08s09.rpy:313
-translate korean replay_d08s09_9250fede:
-
-    # jf "He is asking me to send more pictures. He says, he wants to make sure it is right."
-    jf "사진을 더 보내 달라고 하네. 그 사람 말로는, 맞는지 확인하고 싶다고 하는데."
-
-# game/code/d08/extended/d08s09.rpy:316
-translate korean replay_d08s09_c7a60e24:
-
-    # mc "Excellent... Now tell him, your deal was for the costume. The costume is finished and you are ready to ship. Pictures are extra."
-    mc "훌륭해... 이제 이렇게 말해. 우리 거래는 의상에 관한 겁니다. 의상은 완성되었고 이제 보낼 겁니다. 사진은 별건입니다."
-
-# game/code/d08/extended/d08s09.rpy:319
-translate korean replay_d08s09_929654c3:
-
-    # jf "What? What are you talking about?"
-    jf "뭐? 무슨 말을 하는 거야?"
-
-# game/code/d08/extended/d08s09.rpy:320
-translate korean replay_d08s09_9a89d002:
-
-    # mc "Just do it, Jessie, you will see."
-    mc "그냥 보내 봐. 제시. 너도 그럼 알게 될 테니까."
-
-# game/code/d08/extended/d08s09.rpy:323
-translate korean replay_d08s09_e5609f1c:
-
-    # jf "Okay...but..."
-    jf "좋아... 하지만..."
-
-# game/code/d08/extended/d08s09.rpy:324
-translate korean replay_d08s09_8e7fa4c2:
-
-    # mc "Now, while we wait, go to..."
-    mc "이제, 기다리고 있으면, 올 거야..."
-
-# game/code/d08/extended/d08s09.rpy:327
-translate korean replay_d08s09_d5394d31:
-
-    # jf "Wow, that was fast, he says, \"How much?\""
-    jf "와, 엄청 빠른데, 답장에, \"얼마죠?\"라고 묻는데."
-
-# game/code/d08/extended/d08s09.rpy:328
-translate korean replay_d08s09_1abaed75:
-
-    # mc "Tell him, \"Different packages, different prices. Standard package is $1K and includes 25 Sexy pictures of me in the costume.\""
-    mc "이렇게 말해, \"구성은 다양하고, 요금도 다릅니다. 표준 구성은 천 달러입니다. 이 구성에는 제가 이 의상을 입은 섹시한 사진 25장이 포함됩니다.\""
-
-# game/code/d08/extended/d08s09.rpy:332
-translate korean replay_d08s09_b55dc74b:
-
-    # jf "$1000 for 25 pictures.{w}.. Are you fucking crazy?"
-    jf "사진 25장에 천 달러.{w}.. 너 씨발 미친 거야?"
-
-# game/code/d08/extended/d08s09.rpy:333
-translate korean replay_d08s09_ec55f1ad:
-
-    # mc "Just type it, and at the end, say, \"And if you want the deluxe package...\""
-    mc "그냥 보내 봐, 그리고 끝엔 이렇게 붙이고, \"그리고 원하신다면 추가 구성도 있습니다...\""
-
-# game/code/d08/extended/d08s09.rpy:336
-translate korean replay_d08s09_c2defa8e:
-
-    # jf "I hope you know what you are doing. Okay... It's sent."
-    jf "네가 알고 하는 짓이길 바라. 좋아... 보냈어."
-
-# game/code/d08/extended/d08s09.rpy:339
-translate korean replay_d08s09_99469c6f:
-
-    # mc "Now, go to WorldwideExpress and see how much it would be to overnight the costume."
-    mc "이제, 월드와이드익스프레스에 가서 의상 익일 배송에 얼마 드는지 알아 봐."
-
-# game/code/d08/extended/d08s09.rpy:342
-translate korean replay_d08s09_0905d529:
-
-    # jf "Overnight to Belgium? That is going to be way too expensive."
-    jf "벨기에로 익일 배송? 그러면 엄청 비싼 걸."
-
-# game/code/d08/extended/d08s09.rpy:343
-translate korean replay_d08s09_4fd3ab1a:
-
-    # mc "Just do it, Jessie."
-    mc "그냥 해 봐, 제시."
-
-# game/code/d08/extended/d08s09.rpy:345
-translate korean replay_d08s09_d8b4f473:
-
-    # jf "Wait, he says, \"What is in the deluxe package?\""
-    jf "잠깐, 이렇게 묻네, \"추가 구성엔 무엇이 포함되죠?\""
-
-# game/code/d08/extended/d08s09.rpy:347
-translate korean replay_d08s09_32e70465:
-
-    # mc "Ha! We got him! Hook line and sinker!"
-    mc "하! 잡았어! 바늘에 줄까지 다 삼겼다고!"
-
-# game/code/d08/extended/d08s09.rpy:350
-translate korean replay_d08s09_c174c775:
-
-    # jf "Huh? What do you mean?"
-    jf "어? 무슨 소리야?"
-
-# game/code/d08/extended/d08s09.rpy:351
-translate korean replay_d08s09_9d368df7:
-
-    # mc "That means, he is in it for AT LEAST $1000. Otherwise he would have said, \"Just ship it.\", since it is already paid for."
-    mc "그러니까 이런 거지. 그 남자는 네 사진에 천 달러를 낼 수 있는 거야. 그렇지 않으면 이렇게 말했겠지. \"그냥 배송해 주세요.\"라고 말이야. 이미 돈을 냈으니까."
-
-# game/code/d08/extended/d08s09.rpy:352
-translate korean replay_d08s09_dffd9cd1:
-
-    # jf "You think so?"
-    jf "그렇게 생각해?"
-
-# game/code/d08/extended/d08s09.rpy:353
-translate korean replay_d08s09_22c3778e:
-
-    # mc "I know so... Now, we just gotta think how to make bank on this."
-    mc "난 그렇게 생각해... 이제, 이걸로 돈을 벌 방법을 생각하기만 하면 돼."
-
-# game/code/d08/extended/d08s09.rpy:355
-translate korean replay_d08s09_b95d1f00:
-
-    # jf "$300 to overnight it. Not as bad as I thought."
-    jf "익일 배송에 삼백 달러야. 생각보다 비싸진 않네."
-
-# game/code/d08/extended/d08s09.rpy:358
-translate korean replay_d08s09_e33bec1b:
-
-    # mc "Okay, I need you to get on your knees."
-    mc "좋아. 이제 무릎 꿇어 봐."
-
-# game/code/d08/extended/d08s09.rpy:360
-translate korean replay_d08s09_db69d4ae:
-
-    # jf "On my knees? What are you up to?"
-    jf "무릎 꿇라구? 넌 뭐하고?"
-
-# game/code/d08/extended/d08s09.rpy:363
-translate korean replay_d08s09_52de73c2:
-
-    # mc "SUBMIT TO THE DEFILER... I HAVE CONQUERED YOU, AND NOW YOU ARE MY CAPTIVE!"
-    mc "더럽히는 자에게 복종하라... 내가 널 정복했으니, 이제 넌 나의 포로다!"
-
-# game/code/d08/extended/d08s09.rpy:365
-translate korean replay_d08s09_6b7a1bf8:
-
-    # jf "Yes my lord..."
-    jf "네 주인님..."
-
-# game/code/d08/extended/d08s09.rpy:368
-translate korean replay_d08s09_af806435:
-
-    # mc "Now just kiss the tip of my dick."
-    mc "이제 내 좆 끝에 입을 맞추기만 해."
-
-# game/code/d08/extended/d08s09.rpy:369
-translate korean replay_d08s09_153e20ff:
-
-    # mc "Send him that and tell him, \"The Deluxe Package is $5K, and includes 100 photos and a video. I will rigorously test the suit then overnight express it to you\"."
-    mc "이 사진을 보내고 이렇게 말해, \"추가 구성은 오천 달러입니다. 사진 백 장과 영상 하나가 포함됩니다. 의상을 철저히 시험한 후 익일 배송으로 당신에게 보내겠습니다\"."
-
-# game/code/d08/extended/d08s09.rpy:372
-translate korean replay_d08s09_be6c771b:
-
-    # jf "Holy Shit... $5K... on top of what he already paid me?"
-    jf "세상에... 오천 달러... 이미 돈을 냈는데도?"
-
-# game/code/d08/extended/d08s09.rpy:374
-translate korean replay_d08s09_9f47a5c2:
-
-    # mc "And tell him if you wait until..."
-    mc "그리고 이렇게 말하는 거야. 기다릴 수 있다면..."
-
-# game/code/d08/extended/d08s09.rpy:375
-translate korean replay_d08s09_b4e40d41:
-
-    # mc "Jessie, when does your period start?"
-    mc "제시, 너 월경 언제 시작해?"
-
-# game/code/d08/extended/d08s09.rpy:378
-translate korean replay_d08s09_4edcfce0:
-
-    # jf "Ha! It started this morning."
-    jf "하! 오늘 아침에 시작했어."
-
-# game/code/d08/extended/d08s09.rpy:380
-translate korean replay_d08s09_3089d35e:
-
-    # mc "Tell him, \"If you hurry, I am still on my period\"."
-    mc "이렇게 말해, \"서두르세요, 저 월경 중이니까요\"."
-
-# game/code/d08/extended/d08s09.rpy:383
-translate korean replay_d08s09_d9837cd3:
-
-    # jf "Hahaha... You're fucking diabolical, alright."
-    jf "하하하... 너 존나게 사악하다, 알겠어."
-
-# game/code/d08/extended/d08s09.rpy:384
-translate korean replay_d08s09_8bd996c6:
-
-    # jf "If this works out, I’ll owe you one."
-    jf "이게 먹히면, 내가 너한테 빚 하나 생기는 거네."
-
-# game/code/d08/extended/d08s09.rpy:388
-translate korean replay_d08s09_d3c00f78:
-
-    # jf "I DON'T FUCKING BELIEVE IT! He's transferring the money!"
-    jf "씨발 믿을 수가 없다! 그 사람이 그 돈을 보냈어!"
-
-# game/code/d08/extended/d08s09.rpy:390
-translate korean replay_d08s09_0327b230:
-
-    # mc "Hard work done. Now we just gotta come through with some pictures and a video."
-    mc "수고했어. 이제 사진이랑 영상만 준비하면 되겠네."
-
-# game/code/d08/extended/d08s09.rpy:391
-translate korean replay_d08s09_6bdab792:
-
-    # jf "Okay, but were using my camera for this. No more cell phone pics!"
-    jf "좋아. 하지만 이번엔 내 카메라 쓸 거야. 폰카 사진은 더 이상 안 돼!"
+    # mc "Take it easy, and hey...{w} Thanks for trying."
+    mc "잘 지내고, 그리고... 야...{w} 시도라도 해 줘서 고맙다."
 
