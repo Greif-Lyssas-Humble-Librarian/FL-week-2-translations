@@ -1,1384 +1,1108 @@
-# game/code/d08/d08s14.rpy:5
-translate korean d08s14_2bbdcd9b:
+# game/code/d08/d08s13.rpy:72
+translate korean d08s13_1b5ba849:
 
-    # "10:00 PM"
-    "오후 10:00"
+    # mct "Time to visit Nora!"
+    mct "노라를 보러 갈 시간이야!"
 
-# game/code/d08/d08s14.rpy:9
-translate korean d08s14_6d508ba5:
+# game/code/d08/d08s13.rpy:85
+translate korean d08s13_bad_6e9977d0:
 
-    # mct "I swear, this has been the longest day ever."
-    mct "맹세코 오늘이 내 인생에서 제일 긴 하루였어."
+    # mc "Hey Nora."
+    mc "안녕하세요. 노라."
 
-# game/code/d08/d08s14.rpy:10
-translate korean d08s14_483455c9:
+# game/code/d08/d08s13.rpy:88
+translate korean d08s13_bad_47a8a55d:
 
-    # mct "I feel like I'm forgetting something..."
-    mct "뭘 잊은 느낌이 드는데..."
+    # nk "[mcname]. I was wondering if I would see you tonight."
+    nk "[mcname]. 오늘 밤에 널 볼 수 있는지 궁금했는데."
 
-# game/code/d08/d08s14.rpy:13
-translate korean d08s14_15ec28ca:
+# game/code/d08/d08s13.rpy:89
+translate korean d08s13_bad_57af39fb:
 
-    # mct "Oh crap! I still need to talk to Lydia about the Party and... fuck!"
-    mct "아 썩을! 리디아에게 파티 얘기도 해야 하고... 씨발!"
+    # nk "You should know... I talked to Polly."
+    nk "너도 알아야겠지... 폴리한테 말했어."
 
-# game/code/d08/d08s14.rpy:14
-translate korean d08s14_683fd61e:
+# game/code/d08/d08s13.rpy:91
+translate korean d08s13_bad_ee87e6f3:
 
-    # mct "What the hell am I going to say to her?"
-    mct "젠장 리디아한테 어떻게 말해야 하지?"
+    # mc "Oh?"
+    mc "오?"
 
-# game/code/d08/d08s14.rpy:16
-translate korean d08s14_5322d16f:
+# game/code/d08/d08s13.rpy:93
+translate korean d08s13_bad_7211a50a:
 
-    # mct "Screw it. It's too late to call her."
-    mct "에라 모르겠다. 리디아한테 전화하긴 너무 늦었어."
+    # nk "Yeah, and she told me everything."
+    nk "그래, 그리고 폴리가 나한테 전부 말했지."
 
-# game/code/d08/d08s14.rpy:17
-translate korean d08s14_4aa92d48:
+# game/code/d08/d08s13.rpy:94
+translate korean d08s13_bad_40f800f2:
 
-    # mct "I'm just going to bed and calling it a day."
-    mct "그냥 자고 오늘 하루를 끝내는 거야."
+    # mc "That's interesting."
+    mc "그거 흥미롭네요."
 
-# game/code/d08/d08s14.rpy:19
-translate korean d08s14_6a630d65:
+# game/code/d08/d08s13.rpy:96
+translate korean d08s13_bad_53e698df:
 
-    # mct "I'll figure out how to talk to Lydia about stuff tomorrow."
-    mct "내일이면 리디아에게 말할 방법이 떠오르겠지."
+    # nk "It was very interesting. Here I was thinking that you betrayed me only twice, but then I find out you betrayed me at least three times."
+    nk "엄청 흥미로웠지. 난 네가 날 두 번만 배신한 줄 알았는데, 사실은 네가 날 적어도 세 번 배신했다는 걸 알게 됐으니까."
 
-# game/code/d08/d08s14.rpy:20
-translate korean d08s14_611dd150:
+# game/code/d08/d08s13.rpy:98
+translate korean d08s13_bad_8a340642:
 
-    # mct "After I get some rest."
-    mct "좀 쉬면 떠오를 거야."
+    # mc "What does that mean?"
+    mc "무슨 말씀이세요?"
 
-# game/code/d08/d08s14.rpy:25
-translate korean d08s14_931e2318:
+# game/code/d08/d08s13.rpy:99
+translate korean d08s13_bad_44d0f07b:
 
-    # mct "Huh? Oh, what the fuck is it now?"
-    mct "어? 아, 씨발 지금 뭐야?"
+    # nk "The second time that you betrayed me was when you came inside me without permission."
+    nk "두 번째 배신은 네가 내 허락도 없이 내 안에 싼 거고."
 
-# game/code/d08/d08s14.rpy:27
-translate korean d08s14_314814d8:
+# game/code/d08/d08s13.rpy:100
+translate korean d08s13_bad_dab16e60:
 
-    # mct "Huh. My phone is ringing..."
-    mct "허. 내 전화 소리네..."
+    # mc "I admit, that was a shitty thing to do, but..."
+    mc "인정해요. 정말 몹쓸 짓을 했어요, 그래도..."
 
-# game/code/d08/d08s14.rpy:29
-translate korean d08s14_c97c7083:
+# game/code/d08/d08s13.rpy:101
+translate korean d08s13_bad_8600a4d6:
 
-    # mct "Oh! It's Lydia!"
-    mct "어! 리디아다!"
+    # nk "But nothing. I trusted you, and you fucked me over. I'm not on the pill."
+    nk "그놈의 그래도는. 난 널 믿었는데 넌 날 엿 먹였어. 난 피임약도 안 먹고 있었는데 말이야."
 
-# game/code/d08/d08s14.rpy:31
-translate korean d08s14_4e85cb4d:
+# game/code/d08/d08s13.rpy:103
+translate korean d08s13_bad_c7997e0b:
 
-    # mc "Hello?"
-    mc "여보세요?"
+    # mc "I didn't know that."
+    mc "그런지 몰랐어요."
 
-# game/code/d08/d08s14.rpy:36
-translate korean d08s14_fbd83197:
+# game/code/d08/d08s13.rpy:106
+translate korean d08s13_bad_3fb3a4f1:
 
-    # lc "Hey [mcname]... I'm sorry, were you sleeping?"
-    lc "안녕 [mcname]... 미안, 자고 있었니?"
+    # nk "You didn't ask."
+    nk "물어보지도 않았잖아."
 
-# game/code/d08/d08s14.rpy:39
-translate korean d08s14_0184386f:
+# game/code/d08/d08s13.rpy:107
+translate korean d08s13_bad_e3d6fe75:
 
-    # mc "Nah, no. I was just thinking about calling you, but worried it would be too late."
-    mc "아니, 아냐. 마침 전화할까 생각 중이었는데 너무 늦은 건 아닌가 하고 고민하고 있었어."
+    # nk "Then you took a photo of my dripping creampie without permission. That was the third betrayal."
+    nk "그다음 넌 허락도 없이 내 질에서 흘러나오는 정액 사진을 찍었어. 이게 세 번째 배신이야."
 
-# game/code/d08/d08s14.rpy:42
-translate korean d08s14_af9d0b26:
+# game/code/d08/d08s13.rpy:109
+translate korean d08s13_bad_956dc698:
 
-    # lc "Oh, you can call me anytime. I'm pretty much an insomniac."
-    lc "아, 언제든지 전화해도 돼. 난 불면증이 상당히 심하니까."
+    # mc "I didn't..."
+    mc "전..."
 
-# game/code/d08/d08s14.rpy:43
-translate korean d08s14_ffe7c7f6:
+# game/code/d08/d08s13.rpy:110
+translate korean d08s13_bad_04b89c8c:
 
-    # mc "Good to know."
-    mc "잘 기억해 둘게."
+    # nk "You saw an opportunity to score some points and you took advantage of me."
+    nk "넌 날 그저 점수 몇 점 딸 기회로만 보고 이용한 거야."
 
-# game/code/d08/d08s14.rpy:44
-translate korean d08s14_061d70f1:
+# game/code/d08/d08s13.rpy:111
+translate korean d08s13_bad_4df952bc:
 
-    # lc "Is this a good time? I mean, if you're getting ready to sleep I can just wish you a good night..."
-    lc "지금 시간 괜찮니? 그러니까, 자려고 하던 중이었으면 잘 자라고만 하고 끊을게..."
+    # mc "I wouldn't say..."
+    mc "전 그렇게까지는..."
 
-# game/code/d08/d08s14.rpy:46
-translate korean d08s14_e23cc2c8:
+# game/code/d08/d08s13.rpy:114
+translate korean d08s13_bad_6fb0f751:
 
-    # mc "It's a great time. I'm basically a night-owl."
-    mc "엄청 괜찮아. 난 기본적으로 밤에 활동하는 유형이라."
+    # nk "Shut your fucking mouth.{w} Do you even remember what the first betrayal was?"
+    nk "씨발 아가리 닥쳐.{w} 첫 번째 배신이 뭔지는 기억이나 해?"
 
-# game/code/d08/d08s14.rpy:47
-translate korean d08s14_1bb2926b:
+# game/code/d08/d08s13.rpy:116
+translate korean d08s13_bad_fca52711:
 
-    # lc "Cool. It can get so boring at night when there's no one to talk to."
-    lc "잘됐네. 말할 사람이 없으면 밤이 엄청 지루해지더라."
+    # mc "No."
+    mc "아뇨."
 
-# game/code/d08/d08s14.rpy:48
-translate korean d08s14_9296a42a:
+# game/code/d08/d08s13.rpy:117
+translate korean d08s13_bad_a155200a:
 
-    # mc "Yeah, yeah. Exactly. I mean, I'm kinda used to it, but it's nice to hear your voice."
-    mc "맞아, 맞아. 바로 그거야. 그러니까, 난 혼자 밤을 보내는 데 익숙하긴 한데, 그래도 네 목소리를 들으니 정말 좋다."
+    # nk "That's the one that Polly told me about. You know... my blind date."
+    nk "폴리가 나한테 말해 준 거니까, 너도 알겠지... 내 소개팅."
 
-# game/code/d08/d08s14.rpy:51
-translate korean d08s14_aca01c9a:
+# game/code/d08/d08s13.rpy:121
+translate korean d08s13_bad_48e127d5:
 
-    # lc "Aww. You're sweet."
-    lc "어우우. 상냥하구나."
+    # nk "She told me that she had explicitly told you that I wasn't interested in her, so you schemed together to trick me into letting her have her way with me."
+    nk "폴리가 다 말해 줬어. 자기가 너한테 분명히 말했다더라, 내가 자기한테 관심 없다고. 그런데 너희 둘이 짜고 날 속여서 폴리가 날 마음대로 주무르게 만든 거잖아."
 
-# game/code/d08/d08s14.rpy:52
-translate korean d08s14_27522bcc:
+# game/code/d08/d08s13.rpy:123
+translate korean d08s13_bad_924a0fba:
 
-    # mc "And you're lovely."
-    mc "그리고 넌 사랑스러워."
+    # nk "In spite of all that, I'm going to do you a favor."
+    nk "그 모든 일에도 불구하고, 네게 한 가지 호의를 베풀 거야."
 
-# game/code/d08/d08s14.rpy:54
-translate korean d08s14_9f46f640:
+# game/code/d08/d08s13.rpy:124
+translate korean d08s13_bad_c17ef8ec:
 
-    # lc "Oh, thanks!{w} So, I wanted to say something to you..."
-    lc "아, 고마워!{w} 그래서, 내가 말하고 싶었던 건..."
+    # mc "What's that?"
+    mc "호의라니요?"
 
-# game/code/d08/d08s14.rpy:57
-translate korean d08s14_fadb9955:
+# game/code/d08/d08s13.rpy:125
+translate korean d08s13_bad_b80b0bdd:
 
-    # mc "Yeah, I guess we need to talk about some things."
-    mc "그렇지, 우리 이야기할 게 좀 있었지."
+    # nk "I'm not going to tell Lydia what a pile of shit you are."
+    nk "리디아한테 네가 얼마나 쓰레기 같은 새끼인지 말하지 않겠다고."
 
-# game/code/d08/d08s14.rpy:58
-translate korean d08s14_691e1d3f:
+# game/code/d08/d08s13.rpy:126
+translate korean d08s13_bad_da7eeebc:
 
-    # lc "Let me start... okay?"
-    lc "내가 먼저 말해도... 괜찮지?"
+    # mc "Thanks for that."
+    mc "고마워요."
 
-# game/code/d08/d08s14.rpy:59
-translate korean d08s14_bcf9b8d1:
+# game/code/d08/d08s13.rpy:127
+translate korean d08s13_bad_5b4dd44c:
 
-    # mc "Sure, go ahead."
-    mc "응, 말해 봐."
+    # nk "In fact... I'm not going to tell anyone else about any of this. Not for you, but because I don't want myself or my business associated with you."
+    nk "사실... 이 일에 관해선 누구한테도 말할 생각은 없어. 널 위해서가 아니야. 나나 내 가게가 네놈이랑 엮이는 게 싫기 때문이야."
 
-# game/code/d08/d08s14.rpy:62
-translate korean d08s14_9cfb7b0e:
+# game/code/d08/d08s13.rpy:129
+translate korean d08s13_bad_8342f3c1:
 
-    # lc "So... I like you.{w} Like, I really like you.{w} A lot."
-    lc "저기... 나 너 좋아해.{w} 그러니까, 진짜로 좋아해.{w} 아주 많이."
+    # nk "We're not friends. I don't trust you. I don't want to see you in here ever again."
+    nk "우린 친구 같은 것도 아냐. 난 널 믿을 수가 없어. 다시는 여기 오지 마."
 
-# game/code/d08/d08s14.rpy:63
-translate korean d08s14_a504c51f:
+# game/code/d08/d08s13.rpy:131
+translate korean d08s13_bad_4c6d584d:
 
-    # mc "I'm pretty much head over heels about you too."
-    mc "나도 너한테 정말 푹 빠졌어."
+    # mc "I can do that."
+    mc "그렇게 할게요."
 
-# game/code/d08/d08s14.rpy:65
-translate korean d08s14_5142227c:
+# game/code/d08/d08s13.rpy:133
+translate korean d08s13_bad_4e037cfe:
 
-    # lc "Huh.{w} So, yeah..."
-    lc "후아.{w} 그러니까, 음..."
+    # nk "Now, if you'll please leave, I have some cleaning up to do."
+    nk "이제, 네가 떠난다면 좋겠네. 난 청소가 남았으니까."
 
-# game/code/d08/d08s14.rpy:66
-translate korean d08s14_f49fff8f:
+# game/code/d08/d08s13.rpy:136
+translate korean d08s13_bad_7ac29dd3:
 
-    # mc "Yeah?"
-    mc "응?"
+    # nk "Hey [mcname]! One last thing!"
+    nk "야 [mcname]! 마지막으로 하나만 묻자!"
 
-# game/code/d08/d08s14.rpy:69
-translate korean d08s14_7b443095:
+# game/code/d08/d08s13.rpy:137
+translate korean d08s13_bad_9faa223e:
 
-    # lc "Sorry... this is a little hard to say."
-    lc "미안... 말하기 좀 어렵네."
+    # nk "Before you go, answer me something."
+    nk "가기 전에, 이거 하나 답해 봐."
 
-# game/code/d08/d08s14.rpy:72
-translate korean d08s14_81030e57:
+# game/code/d08/d08s13.rpy:139
+translate korean d08s13_bad_d878b941:
 
-    # mct "Oh fuck... is she breaking up with me already!?!"
-    mct "오 젠장... 벌써 나랑 헤어지려고 하는 거야!?!"
+    # mc "Sure... anything."
+    mc "네... 뭐든지 물으세요."
 
-# game/code/d08/d08s14.rpy:74
-translate korean d08s14_dc9dd842:
+# game/code/d08/d08s13.rpy:140
+translate korean d08s13_bad_e9fdbe40:
 
-    # mc "Take your time."
-    mc "천천히 말해도 돼."
+    # nk "You creampied me without protection or pill. I'm sure I'm not pregnant, but I gotta ask... what if you had knocked me up?"
+    nk "넌 피임도 안 하고 내 안에 쌌어. 임신하진 않은 것 같지만 물어나 보자... 내가 임신했으면 어떻게 했을 거야?"
 
-# game/code/d08/d08s14.rpy:76
-translate korean d08s14_519188bb:
+# game/code/d08/d08s13.rpy:142
+translate korean d08s13_bad_64e977d7:
 
-    # lc "Thanks.{w} I like you, so I don't want to ever put you in a position where you feel that you have to lie to me."
-    lc "고마워.{w} 난 네가 마음에 들어, 그래서 나에게 거짓말해야 한다고 느끼도록 만들고 싶지 않아."
+    # mc "Huh. I hadn't really thought about it."
+    mc "어. 그 문제에 관해선 생각해 본 적이 없네요."
 
-# game/code/d08/d08s14.rpy:77
-translate korean d08s14_05500ff6:
+# game/code/d08/d08s13.rpy:144
+translate korean d08s13_bad_725d55c4:
+
+    # nk "Think about it now.{w} What if you had knocked me up?"
+    nk "지금 생각해.{w} 내가 임신했으면 어떻게 했을 거냐고."
+
+# game/code/d08/d08s13.rpy:152
+translate korean d08s13_bad_056ae71d:
+
+    # nk "Good to know."
+    nk "잘 알겠어."
+
+# game/code/d08/d08s13.rpy:154
+translate korean d08s13_bad_49bea9e8:
+
+    # mc "Alright, I guess I'll see you around... or not."
+    mc "좋아요, 그럼 또 봐요... 보지 못할 수도 있겠네요."
+
+# game/code/d08/d08s13.rpy:157
+translate korean d08s13_bad_38c1c13f:
+
+    # nk "Not.{w} Definitely not."
+    nk "못 봐.{w} 확실히 끝이야."
+
+# game/code/d08/d08s13.rpy:158
+translate korean d08s13_bad_5630f8f2:
+
+    # mc "Yeah, okay."
+    mc "예, 알겠어요."
+
+# game/code/d08/d08s13.rpy:166
+translate korean d08s13_bad_d11f678e:
+
+    # mc "Hey Polly, I guess..."
+    mc "안녕, 폴리, 그게..."
+
+# game/code/d08/d08s13.rpy:169
+translate korean d08s13_bad_52318bd1:
+
+    # pw "WHAT THE FUCK IS WRONG WITH YOU!?!?"
+    pw "씨발, 넌 도대체 뭐가 문제야!?!?"
+
+# game/code/d08/d08s13.rpy:170
+translate korean d08s13_bad_7e604e7b:
+
+    # mc "I'm sorry, I just..."
+    mc "미안, 난 그저..."
+
+# game/code/d08/d08s13.rpy:173
+translate korean d08s13_bad_4fe9e3d9:
+
+    # pw "YOU RUINED EVERYTHING!!!"
+    pw "네가 전부 망쳤잖아!!!"
+
+# game/code/d08/d08s13.rpy:175
+translate korean d08s13_bad_b2472b88:
+
+    # mc "I didn't mean..."
+    mc "그럴 생각은 아니..."
+
+# game/code/d08/d08s13.rpy:176
+translate korean d08s13_bad_ab25b77a:
+
+    # pw "FUCK OFF! FUCK YOURSELF!! AND STAY THE FUCK AWAY FROM ME!!!"
+    pw "꺼져! 꺼져 버리라고!! 그리고 씨발 내 근처엔 다신 얼씬도 하지 마!!!"
+
+# game/code/d08/d08s13.rpy:191
+translate korean d08s13_good_6e9977d0:
+
+    # mc "Hey Nora."
+    mc "안녕하세요, 노라."
+
+# game/code/d08/d08s13.rpy:194
+translate korean d08s13_good_47a8a55d:
+
+    # nk "[mcname]. I was wondering if I would see you tonight."
+    nk "[mcname]. 오늘 밤에 널 볼 수 있는지 궁금했는데."
+
+# game/code/d08/d08s13.rpy:195
+translate korean d08s13_good_6f8a850c:
+
+    # nk "I would offer you a drink, but I'm all out."
+    nk "한 잔 주고 싶은데, 다 떨어졌네."
+
+# game/code/d08/d08s13.rpy:196
+translate korean d08s13_good_ef364f55:
+
+    # mc "No chance at one of those terrific lattes?"
+    mc "훌륭한 라테 한 잔도 말이에요?"
+
+# game/code/d08/d08s13.rpy:197
+translate korean d08s13_good_b9595d94:
+
+    # nk "Afraid not. I'm sold out of everything until tomorrow's delivery arrives."
+    nk "아쉽지만 그래. 전부 다 팔아서 내일 배달을 기다려야 해."
+
+# game/code/d08/d08s13.rpy:198
+translate korean d08s13_good_7a80a7c6:
+
+    # mc "Good for you!"
+    mc "잘됐네요!"
+
+# game/code/d08/d08s13.rpy:201
+translate korean d08s13_good_ebd20eeb:
+
+    # nk "Yeah, I guess I've got you to thank for that."
+    nk "응, 네 덕분이지."
+
+# game/code/d08/d08s13.rpy:203
+translate korean d08s13_good_86607bf1:
+
+    # mc "So, I guess we can just get down to business."
+    mc "그럼 바로 본론으로 들어가면 되겠네요."
+
+# game/code/d08/d08s13.rpy:204
+translate korean d08s13_good_09c28ec4:
+
+    # nk "Indeed."
+    nk "그렇지."
+
+# game/code/d08/d08s13.rpy:205
+translate korean d08s13_good_168c14c0:
+
+    # mc "If you want to... {w}Is everything alright? You seem kinda weird tonight."
+    mc "원하시면... {w}노라, 괜찮아요? 오늘 좀 이상해 보이시네요."
+
+# game/code/d08/d08s13.rpy:206
+translate korean d08s13_good_459dc244:
+
+    # nk "Well, you know... {w}it's the third blind date."
+    nk "흠, 너도 알지... {w}이게 세 번째 소개팅이니까."
+
+# game/code/d08/d08s13.rpy:208
+translate korean d08s13_good_a70f0f27:
+
+    # mc "Yeah, so?"
+    mc "예, 그런데요?"
+
+# game/code/d08/d08s13.rpy:211
+translate korean d08s13_good_7062e275:
+
+    # nk "You know what the third date means."
+    nk "세 번째 데이트가 무슨 의미인지 너도 알잖아."
+
+# game/code/d08/d08s13.rpy:213
+translate korean d08s13_good_0822e077:
+
+    # mc "Oh, you think..."
+    mc "아, 노라 설마..."
+
+# game/code/d08/d08s13.rpy:214
+translate korean d08s13_good_ded0a03c:
+
+    # nk "I've never had sex with someone that I didn't know."
+    nk "난 모르는 사람이랑 섹스해 본 적 없어."
+
+# game/code/d08/d08s13.rpy:215
+translate korean d08s13_good_96e2b4de:
+
+    # mc "Well, I wouldn't worry too much about that."
+    mc "음, 그 점에 관해선 걱정하지 않아도 된다고 봐요."
+
+# game/code/d08/d08s13.rpy:216
+translate korean d08s13_good_880fc799:
+
+    # nk "You know the kids in here keep talking about that Fetish Locator app."
+    nk "여기에 오는 애들이 페티시 로케이터라는 앱에 관해 말하는 거 알지."
+
+# game/code/d08/d08s13.rpy:217
+translate korean d08s13_good_a31340dd:
+
+    # mc "Really?"
+    mc "정말요?"
+
+# game/code/d08/d08s13.rpy:219
+translate korean d08s13_good_75131eef:
+
+    # nk "Yeah, you wouldn't believe some of the things..."
+    nk "그래, 사람들이 그 앱 때문에 하는 짓을 들으면 믿지 못할걸..."
+
+# game/code/d08/d08s13.rpy:221
+translate korean d08s13_good_b2aba0e3:
+
+    # mc "Like what?"
+    mc "예를 들자면요?"
+
+# game/code/d08/d08s13.rpy:223
+translate korean d08s13_good_10f23c83:
+
+    # nk "Well, yesterday there was a weird amount of spanking in my shop."
+    nk "음, 어젠 가게에서 찰싹 치는 일이 엄청 많았어."
+
+# game/code/d08/d08s13.rpy:224
+translate korean d08s13_good_3e1cb133:
+
+    # mc "Did anyone try to..."
+    mc "누가 노라한테...?"
+
+# game/code/d08/d08s13.rpy:225
+translate korean d08s13_good_7d0f425e:
+
+    # nk "That's how I found out about it. A couple of nerds asked if they could spank me for points."
+    nk "그래서 알게 됐지. 웬 덕후 같은 애 둘이 오더니, 점수 좀 벌겠다고 내 엉덩이 좀 때려도 되겠냐고 묻더라."
+
+# game/code/d08/d08s13.rpy:226
+translate korean d08s13_good_43393439:
+
+    # mc "Did you?"
+    mc "그래서 해 줬어요?"
+
+# game/code/d08/d08s13.rpy:227
+translate korean d08s13_good_f0d1939d:
+
+    # nk "I didn't even consider it. I was too busy to think about that kinda thing."
+    nk "고민도 안 해 봤어. 그런 거 생각하기엔 너무 바빴으니까."
+
+# game/code/d08/d08s13.rpy:228
+translate korean d08s13_good_3717aeb9:
+
+    # mc "Probably wouldn't be too good for business."
+    mc "손님이 주인을 때리는 건 장사에 별로 좋지 않긴 하겠네요."
+
+# game/code/d08/d08s13.rpy:231
+translate korean d08s13_good_eefe5415:
+
+    # nk "That too.{w} Today I found a girl trying to suck off a guy at one of the tables."
+    nk "그것도 문제지.{w} 오늘은 테이블 중 하나에서 여자애가 남자애를 빨려고 하는 것까지 봤다니까."
+
+# game/code/d08/d08s13.rpy:233
+translate korean d08s13_good_f7800da2:
+
+    # mc "Seriously? These tables wouldn't hide anything."
+    mc "정말로요? 여기 테이블에선 가릴 수 있는 것도 없잖아요."
+
+# game/code/d08/d08s13.rpy:234
+translate korean d08s13_good_99f74c0b:
+
+    # nk "I know. They said today's challenge is blowjobs. I told them to at least go to the bathroom!"
+    nk "그러니까 말야. 걔들 하는 말이 오늘 도전이 블로우잡이라는 거야. 그래서 그럴 거면 적어도 화장실에서 하라고 했다니까!"
+
+# game/code/d08/d08s13.rpy:235
+translate korean d08s13_good_41b5f399:
+
+    # mc "Some people."
+    mc "그런 사람들이 다 있네요."
+
+# game/code/d08/d08s13.rpy:236
+translate korean d08s13_good_63c777b1:
+
+    # nk "There must have been five couples that snuck into the bathroom together today."
+    nk "화장실로 숨어든 커플만 다섯 쌍은 될 거야."
+
+# game/code/d08/d08s13.rpy:237
+translate korean d08s13_good_83dbd5f3:
+
+    # mc "What's the point of that? The meter high club?"
+    mc "대체 왜 그런 걸까요? 지상 1미터 화장실 클럽이라도 만들 생각인가?"
+
+# game/code/d08/d08s13.rpy:241
+translate korean d08s13_good_acfeceaa:
+
+    # nk "Alright, I guess it's time that I got changed."
+    nk "됐다, 이제 갈아입을 시간이네."
+
+# game/code/d08/d08s13.rpy:245
+translate korean d08s13_good_d87a1e31:
+
+    # nk "How do I look?"
+    nk "어때 보여?"
+
+# game/code/d08/d08s13.rpy:248
+translate korean d08s13_good_f5b95335:
+
+    # mc "Damn! Hot and Fresh, just like you!"
+    mc "젠장! 뜨겁고 신선하네요, 바로 노라처럼요!"
+
+# game/code/d08/d08s13.rpy:250
+translate korean d08s13_good_067d6c90:
+
+    # nk "Ha! Thanks..."
+    nk "하! 고마워..."
+
+# game/code/d08/d08s13.rpy:252
+translate korean d08s13_good_2452af63:
+
+    # mc "So, tonight is going to be a little bit different."
+    mc "그렇지, 오늘 밤은 조금 다르게 갈 거예요."
+
+# game/code/d08/d08s13.rpy:253
+translate korean d08s13_good_3a6ba69b:
+
+    # nk "Well, it is the third date."
+    nk "음, 이게 세 번째니까."
+
+# game/code/d08/d08s13.rpy:256
+translate korean d08s13_good_15d65548:
+
+    # mc "Not like that, as far as I know, but I am supposed to tie you up a little."
+    mc "제가 알기로는 그런 의미가 아니지만, 오늘은 노라를 조금 묶어야 해요."
+
+# game/code/d08/d08s13.rpy:262
+translate korean d08s13_good_9e7f8494:
+
+    # nk "Kinky. I love it."
+    nk "변태 같네. 마음에 들어."
+
+# game/code/d08/d08s13.rpy:263
+translate korean d08s13_good_b5c49d2a:
+
+    # mc "Alright, I'm just going to bind your arms behind your back, if that's okay with you."
+    mc "좋아요, 두 팔을 등 뒤로 해서 묶을게요. 노라가 괜찮다면요."
+
+# game/code/d08/d08s13.rpy:264
+translate korean d08s13_good_09e15fe8:
+
+    # nk "Go ahead."
+    nk "어서 해."
+
+# game/code/d08/d08s13.rpy:267
+translate korean d08s13_good_6599dc52:
+
+    # mc "You are still going to be blindfolded, so I guess we should talk about your safe word."
+    mc "여전히 안대는 해야 하구요. 안전어에 관해서도 말해야겠네요."
+
+# game/code/d08/d08s13.rpy:268
+translate korean d08s13_good_391e9a18:
+
+    # nk "Scrumbles."
+    nk "긁어대기."
+
+# game/code/d08/d08s13.rpy:270
+translate korean d08s13_good_05500ff6:
 
     # mc "Huh?"
-    mc "응?"
+    mc "예?"
 
-# game/code/d08/d08s14.rpy:78
-translate korean d08s14_a5bb9100:
+# game/code/d08/d08s13.rpy:272
+translate korean d08s13_good_182ce646:
 
-    # lc "Honesty is important, ya'know? Especially if two people are kinda sorta in a..."
-    lc "정직한 게 중요해, 알지? 특히 두 사람이 일종의..."
+    # nk "My safe word is Scrumbles."
+    nk "내 안전어는 긁어대기야."
 
-# game/code/d08/d08s14.rpy:79
-translate korean d08s14_6f04813f:
+# game/code/d08/d08s13.rpy:273
+translate korean d08s13_good_0e959ed4:
 
-    # mc "... a relationship?"
-    mc "... 연인 관계라면?"
+    # mc "Nice. Easy to remember."
+    mc "좋네요. 기억하기도 쉽고."
 
-# game/code/d08/d08s14.rpy:80
-translate korean d08s14_c7da9593:
+# game/code/d08/d08s13.rpy:274
+translate korean d08s13_good_5fd0c4b2:
 
-    # lc "Right. That.{w} Honesty is important in relationships."
-    lc "맞아, 그런 관계.{w} 연인 사이에는 정직함이 중요해."
+    # nk "Scrumbles is absolutely unforgettable."
+    nk "긁어대기는 확실히 잊기 어렵지."
 
-# game/code/d08/d08s14.rpy:83
-translate korean d08s14_3cdcae77:
+# game/code/d08/d08s13.rpy:278
+translate korean d08s13_good_f5ec0da6:
 
-    # mc "Yeah. True. Honesty, communication, and all that is part of being together."
-    mc "맞아. 그렇지. 정직함과 소통 같은 게 함께하는 관계의 일부지."
+    # mc "Sounds like a story I'd like to hear sometime. Any questions or concerns before we get started."
+    mc "언젠가 그거에 관한 이야기를 듣고 싶네요. 시작하기 전에 궁금한 거나 걱정되는 거 있어요?"
 
-# game/code/d08/d08s14.rpy:84
-translate korean d08s14_1f51feb0:
+# game/code/d08/d08s13.rpy:280
+translate korean d08s13_good_bd03378a:
 
-    # lc "Exactly!{w} I don't know how to say this."
-    lc "바로 그거야!{w} 난 이걸 어떻게 말해야 할지 모르겠어."
+    # nk "You're not my blind date, are you?"
+    nk "네가 내 소개팅 상대는 아닌 거지?"
 
-# game/code/d08/d08s14.rpy:85
-translate korean d08s14_3ce3bca2:
+# game/code/d08/d08s13.rpy:282
+translate korean d08s13_good_8fbf7722:
 
-    # mc "Did I do something or say something that..."
-    mc "내가 한 일이나 말한 거 때문이..."
+    # mc "Nope. Never have been."
+    mc "아니에요. 전에도 아니었고 지금도 아니고요."
 
-# game/code/d08/d08s14.rpy:88
-translate korean d08s14_fc924438:
+# game/code/d08/d08s13.rpy:283
+translate korean d08s13_good_9302c712:
 
-    # lc "No! No, nothing like that.{w} You're great. It's just...{w} me."
-    lc "아냐! 아냐, 그런 거 아냐.{w} 넌 대단해. 그냥...{w} 나 때문이야."
+    # nk "Okay. Will I see my blind date tonight?"
+    nk "알겠어. 오늘 밤엔 내 상대를 볼 수 있는 거야?"
 
-# game/code/d08/d08s14.rpy:89
-translate korean d08s14_06f67a61:
+# game/code/d08/d08s13.rpy:284
+translate korean d08s13_good_379def79:
 
-    # mc "Huh? I think you lost me."
-    mc "어? 무슨 말인지 잘 모르겠어."
+    # mc "Nope. You'll remain blindfolded... as far as I know."
+    mc "아뇨. 노라는 안대를 쓰게 될 거예요... 제가 아는 한 말이죠."
 
-# game/code/d08/d08s14.rpy:90
-translate korean d08s14_fcf296a1:
+# game/code/d08/d08s13.rpy:285
+translate korean d08s13_good_7445519d:
 
-    # lc "See... that's exactly what I don't want. I don't want to lose you."
-    lc "있지... 내가 원하지 않는 게 바로 그거야. 난 널 잃고 싶지 않아."
+    # nk "Fair enough. Make sure he knows not to cum inside me. I'm not on the pill."
+    nk "잘 알겠어. 내 안에 싸면 안 된다고만 말해 둬. 피임약 안 먹었으니까."
 
-# game/code/d08/d08s14.rpy:91
-translate korean d08s14_8b86ec66:
+# game/code/d08/d08s13.rpy:289
+translate korean d08s13_good_8a3cc682:
 
-    # mc "Don't worry... I'm not going anywhere."
-    mc "걱정하지 마... 난 어디에도 안 간다구."
+    # mc "I will definitely mention it, but only if it seems relevant."
+    mc "확실히 전달해 두죠. 성관계까지 갈 것 같으면 꼭 말할게요."
 
-# game/code/d08/d08s14.rpy:94
-translate korean d08s14_216b9803:
+# game/code/d08/d08s13.rpy:291
+translate korean d08s13_good_efe5def7:
 
-    # lc "I don't want to lose you, but I'm afraid that I might push you away."
-    lc "난 널 잃고 싶지 않지만, 내가 널 밀어낼까 봐 두려워."
+    # nk "You don't think..."
+    nk "너 설마..."
 
-# game/code/d08/d08s14.rpy:95
-translate korean d08s14_9a63b394:
+# game/code/d08/d08s13.rpy:292
+translate korean d08s13_good_88aff48a:
 
-    # lc "I'm afraid that I might make you lie to me, and cause distrust, and ruin everything that's good between us."
-    lc "난 네가 나한테 거짓말하게 만들 수도 있어. 그래서 우리 사이에 불신이 생길 수도 있지. 우리 사이에 좋은 일을 전부 망칠 수도 있고."
+    # mc "Third date might be traditional, but your blind dates aren't very traditional."
+    mc "흔히 세 번째 데이트에 섹스한다고는 하지만, 노라의 소개팅들은 평범한 데이트가 아니잖아요."
 
-# game/code/d08/d08s14.rpy:96
-translate korean d08s14_d19976cd:
+# game/code/d08/d08s13.rpy:293
+translate korean d08s13_good_a135b623:
 
-    # mc "I understand the words you are saying, but I think I'm missing the meaning."
-    mc "말은 알겠지만, 속뜻이 뭔지는 잘 모르겠어."
+    # nk "I guess that's true, but..."
+    nk "그런 거 같네, 그래도..."
 
-# game/code/d08/d08s14.rpy:98
-translate korean d08s14_9b3411c2:
+# game/code/d08/d08s13.rpy:294
+translate korean d08s13_good_8492471e:
 
-    # lc "Look... I'm sure you've heard my reputation."
-    lc "그러니까... 내 평판에 관해서 들어 봤을 거야."
+    # mc "If that happens tonight, I would be extremely surprised."
+    mc "오늘 그런 일이 일어난다면, 엄청 놀랄 거예요."
 
-# game/code/d08/d08s14.rpy:99
-translate korean d08s14_ea99eb97:
+# game/code/d08/d08s13.rpy:295
+translate korean d08s13_good_bb23bfe6:
 
-    # mc "I only believe the good stuff I hear about you."
-    mc "난 좋은 말만 믿고 있어."
+    # nk "Huh. Okay."
+    nk "응. 좋아."
 
-# game/code/d08/d08s14.rpy:101
-translate korean d08s14_3e57100c:
+# game/code/d08/d08s13.rpy:299
+translate korean d08s13_good_7c4609ae:
 
-    # lc "That's sweet, but I've got a line of ex-boyfriends that must call me names behind my back. I'm sure you must have heard them all."
-    lc "신경 써 주니 고맙네. 그치만 내 뒤에 험담을 하는 예전 남자 친구들이 많아. 그런 이야기 전부 들어 봤을 거구."
+    # mc "Alright, I'm going to blindfold you now."
+    mc "어쨌든, 이제 안대를 씌울게요."
 
-# game/code/d08/d08s14.rpy:103
-translate korean d08s14_b91f2ead:
+# game/code/d08/d08s13.rpy:300
+translate korean d08s13_good_b707cc0d:
 
-    # mct "A line of ex-boyfriends? I thought she was a virgin!"
-    mct "예전 남자 친구들? 리디아는 처녀라고 생각했는데!"
+    # nk "I trust you."
+    nk "널 믿어."
 
-# game/code/d08/d08s14.rpy:106
-translate korean d08s14_1c4feadb:
+# game/code/d08/d08s13.rpy:303
+translate korean d08s13_good_2f02183f:
 
-    # mc "I don't think I've heard anything like that."
-    mc "난 그런 말 못 들어봤어."
+    # nk "Oh! If I can't speak, my safe word is three grunts in a row."
+    nk "아! 말을 못 할 때는 연달아 세 번 끙끙거리는 게 내 안전 신호야."
 
-# game/code/d08/d08s14.rpy:107
-translate korean d08s14_0d711ec6:
+# game/code/d08/d08s13.rpy:305
+translate korean d08s13_good_5fb021fa:
 
-    # lc "Frigid bitch, the ice queen, and all that."
-    lc "불감증 걸린 년, 얼음 여왕, 이런 소리 말이야."
+    # mc "I hadn't even thought of that. Good to know."
+    mc "그 점은 생각도 못 했네요. 잘 알겠어요."
 
-# game/code/d08/d08s14.rpy:109
-translate korean d08s14_e4e85d26:
+# game/code/d08/d08s13.rpy:306
+translate korean d08s13_good_4938d1ff:
 
-    # mct "WTF?"
-    mct "뭐야 씨발?"
+    # nk "Well, you know, if I'm gagged or gagging..."
+    nk "음, 그러니까, 재갈이 물리거나 목이 막혀 말을 못 할 수도 있으니까..."
 
-# game/code/d08/d08s14.rpy:111
-translate korean d08s14_e83ddf23:
+# game/code/d08/d08s13.rpy:308
+translate korean d08s13_good_ad394c00:
 
-    # mc "What? No... I've never heard anything like that."
-    mc "뭐? 아냐... 난 그런 이야긴 전혀 들어 본 적 없어."
+    # mc "I can imagine. Let me just signal your date."
+    mc "상상이 되네요. 노라의 데이트 상대에게 신호를 보낼게요."
 
-# game/code/d08/d08s14.rpy:112
-translate korean d08s14_99d59feb:
+# game/code/d08/d08s13.rpy:316
+translate korean d08s13_good_deeb53d4:
 
-    # lc "I don't get close to people... like that. It's just...{w} It just isn't the way I'm wired."
-    lc "난 사람들과... 그런 식으로 가까워지지 못해. 난...{w} 그렇게 태어난 것 같아."
+    # nk "[mcname]? Is anyone there?"
+    nk "[mcname]? 거기에 누구 있어?"
 
-# game/code/d08/d08s14.rpy:114
-translate korean d08s14_fe978c56:
+# game/code/d08/d08s13.rpy:319
+translate korean d08s13_good_c36ee90c:
 
-    # mct "AmRose said something like that, but I figured she was just jealous."
-    mct "앰로즈가 그런 말을 하긴 했지만, 질투 때문이라고 생각했었는데."
+    # mc "I'm still here, and so is your date."
+    mc "저 여기에 있어요, 그리고 데이트 상대도 여기에 있고요."
 
-# game/code/d08/d08s14.rpy:117
-translate korean d08s14_f9d5c70a:
+# game/code/d08/d08s13.rpy:320
+translate korean d08s13_good_4a005e06:
 
-    # mc "That's fine. I'm not going to pressure you like that asshat at the Party."
-    mc "괜찮아. 난 파티에 있었던 그 머저리처럼 널 옥죄지 않을 거야."
+    # nk "You sound so far away, where is my..."
+    nk "멀리에서 소리가 들리는데, 어디에..."
 
-# game/code/d08/d08s14.rpy:118
-translate korean d08s14_752c03f9:
+# game/code/d08/d08s13.rpy:325
+translate korean d08s13_good_12d74fb8:
 
-    # lc "Oh, yeah. Jerome.{w} He was never my boyfriend... he was just a friend who happened to be male."
-    lc "아, 맞다. 제롬.{w} 걘 내 남자 친구는 아니었어... 그저 우연히 남자였을 뿐인 친구였지."
+    # nk "Oh..!"
+    nk "아..!"
 
-# game/code/d08/d08s14.rpy:120
-translate korean d08s14_b967bda0:
+# game/code/d08/d08s13.rpy:332
+translate korean d08s13_good_1b63aa25:
 
-    # lc "Yet, even he apparently expected something physical from me."
-    lc "그런데 그런 제롬조차 나와 육체적인 관계를 기대했던 모양이야."
+    # nk "You're driving me wild. Please..."
+    nk "넌 날 미치게 만들어. 제발..."
 
-# game/code/d08/d08s14.rpy:121
-translate korean d08s14_2917ddf2:
+# game/code/d08/d08s13.rpy:336
+translate korean d08s13_good_510fdab2:
 
-    # mc "Don't worry. I would never do anything like that to you."
-    mc "걱정 마. 난 그런 짓을 하지 않을 거야."
+    # nk "Please... please let me..."
+    nk "제발... 제발 내가..."
 
-# game/code/d08/d08s14.rpy:122
-translate korean d08s14_43a11443:
+# game/code/d08/d08s13.rpy:345
+translate korean d08s13_good_697a07cf:
 
-    # lc "I know, I know...{w} but I can't know, ya'know?"
-    lc "알아, 알아...{w} 하지만 정말 그럴지는 확신할 수 없잖아."
+    # nk "Mmmmm..."
+    nk "으으으음..."
 
-# game/code/d08/d08s14.rpy:123
-translate korean d08s14_528accdb:
+# game/code/d08/d08s13.rpy:349
+translate korean d08s13_good_093552f8:
 
-    # mc "I don't understand."
-    mc "내가 이해를 못하는 거 같아."
+    # nk "Please let me do something for you this time."
+    nk "제발 이번에는 내가 뭐라도 보답하게 해 줘."
 
-# game/code/d08/d08s14.rpy:126
-translate korean d08s14_3981883e:
+# game/code/d08/d08s13.rpy:351
+translate korean d08s13_good_bb32039b:
 
-    # lc "Min & Antony invited me to that Party. I didn't have to do anything to get in... but you earned your invite another way, right?"
-    lc "민이랑 앤토니가 날 그 파티에 초대했어. 난 파티에 가기 위해 어떤 일도 할 필요가 없었지... 하지만 넌 나랑 다른 방식으로 초대장을 직접 구했지?"
+    # nk "Please... please let me suck your cock."
+    nk "제발... 제발 네 자지를 빨게 해 줘."
 
-# game/code/d08/d08s14.rpy:127
-translate korean d08s14_8d469bfe:
+# game/code/d08/d08s13.rpy:352
+translate korean d08s13_good_4740d846:
 
-    # mc "Umm...{w} yeah."
-    mc "으으음...{w} 그랬지."
+    # nk "I want it. Please. You must be hard by now."
+    nk "그러고 싶어. 제발. 너도 지금 분명히 섰잖아."
 
-# game/code/d08/d08s14.rpy:129
-translate korean d08s14_1948fd41:
+# game/code/d08/d08s13.rpy:355
+translate korean d08s13_good_522cbe58:
 
-    # lc "Which is fine... that doesn't bother me. I need you to know that."
-    lc "어떤 방법이었어도 괜찮아... 나한텐 문제없어. 그 점을 알아 줬으면 좋겠어."
+    # mct "Damn... I'm hard right now and I'm not even the one touching her."
+    mct "젠장... 난 손도 대지 않고 있는데 벌써 서 버렸어."
 
-# game/code/d08/d08s14.rpy:130
-translate korean d08s14_7da50f10:
+# game/code/d08/d08s13.rpy:359
+translate korean d08s13_good_07276dd3:
 
-    # mc "That's... good?"
-    mc "그건... 다행이네?"
+    # nk "I want to suck your hard massive throbbing dick."
+    nk "너의 단단하고 거대하고 고동치는 좆을 빨고 싶어."
 
-# game/code/d08/d08s14.rpy:133
-translate korean d08s14_8c50e41c:
+# game/code/d08/d08s13.rpy:361
+translate korean d08s13_good_bdbbc247:
 
-    # lc "You're a guy.{w} Strike that... You are a Man."
-    lc "넌 남자잖아.{w} 아니, 취소... 넌 진짜 남자니까."
+    # nk "Mmmm yes, I want to feel it. Please please fuck my throat."
+    nk "으으으음 맞아, 네 좆을 느끼고 싶어. 제발 부탁이니까 내 목까지 박아 줘."
 
-# game/code/d08/d08s14.rpy:134
-translate korean d08s14_af788747:
+# game/code/d08/d08s13.rpy:363
+translate korean d08s13_good_77e51390:
 
-    # mc "Thank you?"
-    mc "고마워?"
+    # mct "I think... huh."
+    mct "그러니까... 허."
 
-# game/code/d08/d08s14.rpy:135
-translate korean d08s14_6d8b6bdf:
+# game/code/d08/d08s13.rpy:366
+translate korean d08s13_good_0ee8a712:
 
-    # lc "You're an awesome, excellent, attractive man that I want to spend a lot more time with, but I don't want you to stop being you."
-    lc "넌 대단하고, 훌륭하고, 매력적인 남성이야. 난 너랑 많은 시간을 함께 보내고 싶어. 그렇지만 네가 너답지 않은 일을 하게 만들고 싶진 않아."
+    # mc "Nora, I don't think your blind date is ready to receive oral from you just yet."
+    mc "노라, 소개팅 상대는 아직 구강 성교를 받아 줄 준비가 안 된 것 같네요."
 
-# game/code/d08/d08s14.rpy:136
-translate korean d08s14_fcb35cc6:
+# game/code/d08/d08s13.rpy:368
+translate korean d08s13_good_7135ef2e:
 
-    # mc "Thanks, again... I think."
-    mc "다시 한번 고마워... 아마도."
+    # nk "Oh."
+    nk "아."
 
-# game/code/d08/d08s14.rpy:138
-translate korean d08s14_e934d540:
+# game/code/d08/d08s13.rpy:371
+translate korean d08s13_good_d8516f9e:
 
-    # lc "What I'm saying is that I don't want to hold you back, or make you wait for me, when it comes to taking care of...{w} your needs."
-    lc "내 말은 널 붙잡아 두거나 나를 기다리게 하고 싶지 않다는 거야. 그러니까...{w} 네 욕구를 해소하는 문제에 있어서는."
+    # mc "However, I think they're suggesting another possibility."
+    mc "그래도, 다른 선택지를 제안하는 거 같은데요."
 
-# game/code/d08/d08s14.rpy:139
-translate korean d08s14_acb1d4c6:
+# game/code/d08/d08s13.rpy:378
+translate korean d08s13_good_f806ffa2:
 
-    # mc "Oh.{w} It's really not that big of a deal. I would always choose you over..."
-    mc "아.{w} 정말로 그렇게 큰 문제 아냐. 난 언제나 다른 누구보다 널 선택할..."
+    # mc "I think your date wants to see what my cock would look like in your mouth."
+    mc "제 자지가 노라의 입에서 어떻게 보이는지 보고 싶다는 거 같네요."
 
-# game/code/d08/d08s14.rpy:140
-translate korean d08s14_3188695b:
+# game/code/d08/d08s13.rpy:380
+translate korean d08s13_good_b02f0623:
 
-    # lc "I don't want it to be a choice. I want to share an emotional & mental relationship with you, but I want you to continue exploring the other stuff...{w} with other people."
-    lc "그걸 선택으로 만들고 싶지 않아. 난 너와 감정적이고 정신적인 관계를 갖되, 너는 성적인 부분을...{w} 다른 사람들과 계속 탐색했으면 좋겠어."
+    # nk "Okay. If that's what you want."
+    nk "좋아. 내 상대가 원하는 게 그거라면."
 
-# game/code/d08/d08s14.rpy:141
-translate korean d08s14_bc9eef2a:
+# game/code/d08/d08s13.rpy:383
+translate korean d08s13_good_579399f5:
 
-    # mc "I'm sorry, what?"
-    mc "미안한데, 뭐라고?"
+    # mc "Both of you are okay with this?"
+    mc "둘 다 괜찮죠?"
 
-# game/code/d08/d08s14.rpy:144
-translate korean d08s14_3836c228:
+# game/code/d08/d08s13.rpy:384
+translate korean d08s13_good_ae362559:
 
-    # lc "I just don't want you to lie to me about it. I don't want you to pretend that you're dating me and sneak around behind my back."
-    lc "네가 거짓말하게 만들고 싶지 않아. 그리고 네가 나와 사귀는 척하면서 뒤로는 몰래 다른 사람을 만나게 하고 싶지도 않아."
+    # nk "Yes. Come closer."
+    nk "그래. 가까이 와."
 
-# game/code/d08/d08s14.rpy:145
-translate korean d08s14_f62c81b6:
+# game/code/d08/d08s13.rpy:386
+translate korean d08s13_good_bc4f7606:
 
-    # mc "I would never..."
-    mc "난 절대로..."
+    # mct "This is so weird, but I'm not going to overthink it."
+    mct "이거 엄청 이상한데. 그래도 너무 심각하게 생각하진 말자."
 
-# game/code/d08/d08s14.rpy:146
-translate korean d08s14_e5f695cd:
+# game/code/d08/d08s13.rpy:387
+translate korean d08s13_good_4bcbfe2b:
 
-    # lc "I want you to be physically satisfied, even if that involves other people... at least until I am ready to explore that stuff with you."
-    lc "네가 육체적으로 만족하면 좋겠어, 그러기 위해서는 다른 사람이 필요하다고 하더라도... 적어도 내가 너와 그런 관계를 경험할 준비가 될 때까지는 말이야."
+    # mc "I'm right here. My penis is just in front of your face... if you want it."
+    mc "저 바로 앞에 있어요. 제 성기가 노라 얼굴 바로 앞에 있는데... 원하신다면요."
 
-# game/code/d08/d08s14.rpy:147
-translate korean d08s14_55310c42:
+# game/code/d08/d08s13.rpy:390
+translate korean d08s13_good_6b30a806:
 
-    # mc "Seriously?"
-    mc "진심이야?"
+    # nk "Yesss"
+    nk "그래애애"
 
-# game/code/d08/d08s14.rpy:149
-translate korean d08s14_c3ada1a4:
+# game/code/d08/d08s13.rpy:393
+translate korean d08s13_good_e5ebc67a:
 
-    # lc "I just want us to be honest with each other...{w} So, I want you to tell me about it."
-    lc "난 우리가 서로에게 정직하면 좋겠어...{w} 그래, 나한테 말해 줬으면 좋겠어."
+    # nk "Mmmmmm"
+    nk "으으으으으음"
 
-# game/code/d08/d08s14.rpy:150
-translate korean d08s14_05500ff6_1:
+# game/code/d08/d08s13.rpy:396
+translate korean d08s13_good_95d53ee7:
 
-    # mc "Huh?"
-    mc "어?"
+    # nk "Mmm?"
+    nk "으으음?"
 
-# game/code/d08/d08s14.rpy:151
-translate korean d08s14_5a4cc994:
+# game/code/d08/d08s13.rpy:404
+translate korean d08s13_good_6fcbc0b0:
 
-    # lc "I want you to be able... and willing... to talk to me about that other stuff. Even if we can't do it together."
-    lc "그런 일들도 내게는 거리낌 없이, 기꺼이 이야기할 수 있었으면 해. 우리가 아직은 그런 일을 같이 할 수는 없지만."
+    # nk "Mmmmph!"
+    nk "으으으음프흐!"
 
-# game/code/d08/d08s14.rpy:154
-translate korean d08s14_6bd19203:
+# game/code/d08/d08s13.rpy:412
+translate korean d08s13_good_697a07cf_1:
 
-    # mct "She wants me to fuck other people and tell her about it? This has to be some kind of test."
-    mct "리디아는 내가 다른 사람이랑 떡을 치고 그 일을 자기한테 말하길 바라는 건가? 이건 분명히 일종의 시험인 거 같은데."
+    # nk "Mmmmm..."
+    nk "으으으으음..."
 
-# game/code/d08/d08s14.rpy:157
-translate korean d08s14_15f7106d:
+# game/code/d08/d08s13.rpy:420
+translate korean d08s13_good_95c7633a:
 
-    # mc "I'm so confused."
-    mc "엄청 복잡한데."
+    # mc "Are you okay?"
+    mc "괜찮아요?"
 
-# game/code/d08/d08s14.rpy:158
-translate korean d08s14_c0b335b9:
+# game/code/d08/d08s13.rpy:421
+translate korean d08s13_good_73f940e7:
 
-    # lc "Can you do this for me? Can you tell me something you did?"
-    lc "나한테 해 줄 수 있겠어? 네가 한 일을 나한테 말할 수 있겠어?"
+    # nk "I feel tits against my back! {w}She's a woman?"
+    nk "내 등에서 가슴이 느껴져! {w}여자였어?"
 
-# game/code/d08/d08s14.rpy:159
-translate korean d08s14_3706adfd:
+# game/code/d08/d08s13.rpy:424
+translate korean d08s13_good_a8f56c49:
 
-    # mc "Something that I did?"
-    mc "내가 무슨 일을 했는지?"
+    # mc "Your blind date? Yes, didn't I mention that before?"
+    mc "소개팅 상대 말이죠? 맞아요, 제가 전에 말하지 않았나요?"
 
-# game/code/d08/d08s14.rpy:161
-translate korean d08s14_fc2e6c9f:
+# game/code/d08/d08s13.rpy:426
+translate korean d08s13_good_c7445d83:
 
-    # mct "This has to be a trap."
-    mct "이건 분명히 함정이야."
+    # nk "No, you hadn't mentioned that!"
+    nk "아니, 그런 말은 전혀 안 했잖아!"
 
-# game/code/d08/d08s14.rpy:163
-translate korean d08s14_dc4c1eae:
+# game/code/d08/d08s13.rpy:427
+translate korean d08s13_good_78efd70b:
 
-    # lc "For points... in that app?"
-    lc "그 앱에서 점수를... 받으려고 한 일?"
+    # mc "Is that a problem? Should we stop or continue?"
+    mc "그 점이 걸려요? 여기서 멈출까요 아니면 계속할까요?"
 
-# game/code/d08/d08s14.rpy:167
-translate korean d08s14_0311181c:
+# game/code/d08/d08s13.rpy:428
+translate korean d08s13_good_6a960cd4:
 
-    # mct "Shit! Lydia knows about the app! Fuck, fuck, fuck... I can't let Fetish Locator blackmail her too!"
-    mct "젠장! 리디아가 페티시 로케이터를 알잖아! 씨발, 씨발, 씨발... 페티시 로케이터가 리디아도 협박하게 둘 순 없어!"
+    # nk "..."
+    nk "..."
 
-# game/code/d08/d08s14.rpy:169
-translate korean d08s14_f2b6ae51:
+# game/code/d08/d08s13.rpy:430
+translate korean d08s13_good_3985f243:
 
-    # mc "You know about the app? You're not using it, are you?"
-    mc "너도 그 앱에 관해서 아는 거야? 쓰지는 않는 거지?"
+    # nk "Please continue. I was just surprised. That's all."
+    nk "제발 계속해. 그냥 놀랐을 뿐이야. 그게 다야."
 
-# game/code/d08/d08s14.rpy:172
-translate korean d08s14_651a3900:
+# game/code/d08/d08s13.rpy:432
+translate korean d08s13_good_02bcda90:
 
-    # lc "Fetish Locator? I just know about it from Min."
-    lc "페티시 로케이터 말이지? 민한테 들어서 알고 있을 뿐이야."
+    # nk "Please. I want this. Continue."
+    nk "제발. 이걸 원해. 계속해."
 
-# game/code/d08/d08s14.rpy:173
-translate korean d08s14_e4f9c537:
+# game/code/d08/d08s13.rpy:433
+translate korean d08s13_good_6711bd1e:
 
-    # lc "That is way too...{w} kinky? I mean, I don't even..."
-    lc "그건 너무...{w} 변태스럽잖아? 내 말은, 난 전혀..."
+    # mc "Okay, I'm going to put my cock back in your mouth now."
+    mc "좋아요, 다시 노라 입에 제 자지를 넣죠."
 
-# game/code/d08/d08s14.rpy:174
-translate korean d08s14_6abdd460:
+# game/code/d08/d08s13.rpy:435
+translate korean d08s13_good_eeaa4545:
 
-    # mc "Right, right. Sorry, yeah, you were just saying that wasn't your sort of thing."
-    mc "맞아, 맞아. 미안, 그렇지, 네 취향은 아니라는 거구나."
+    # nk "Yes! Fuck my face like the dirty trickster you both are."
+    nk "그래! 이 음탕한 장난꾸러기 두 녀석아, 내 얼굴을 마구 박아 줘."
 
-# game/code/d08/d08s14.rpy:176
-translate korean d08s14_0424c680:
+# game/code/d08/d08s13.rpy:472
+translate korean d08s13_good_ef1a7cbb:
 
-    # lc "Would it bother you if I had been playing that game? If I had gotten to that Party on points rather than by invite?"
-    lc "내가 그 게임을 했었으면 좀 그랬을까? 파티에 초대받지 않고 점수로 갔으면 말야?"
+    # mc "I'm about to cum..."
+    mc "쌀 것 같아요..."
 
-# game/code/d08/d08s14.rpy:184
-translate korean d08s14_950a2e9a:
+# game/code/d08/d08s13.rpy:476
+translate korean d08s13_good_fd56395c:
 
-    # mc "Umm... No..."
-    mc "으으음... 아니..."
+    # nk "ME TOO!!"
+    nk "나도야!!"
 
-# game/code/d08/d08s14.rpy:186
-translate korean d08s14_bfb0c73c:
+# game/code/d08/d08s13.rpy:479
+translate korean d08s13_good_efb8a03b:
 
-    # lc "See, that's exactly what I'm talking about. I don't want to put you in position to lie."
-    lc "봐, 내가 말하고 있는 게 바로 그거야. 네가 거짓말을 해야만 하는 상황에 두고 싶지 않아."
+    # mc "Where do you want it?"
+    mc "어디에 싸면 좋겠어요?"
 
-# game/code/d08/d08s14.rpy:189
-translate korean d08s14_9812e149:
+# game/code/d08/d08s13.rpy:480
+translate korean d08s13_good_98bd8d90:
 
-    # mc "Okay, yes, it would bother me..."
-    mc "알겠어, 맞아, 그랬으면 신경 쓰였을 거야..."
+    # nk "HER CHOICE!"
+    nk "그녀가 고르게 해!"
 
-# game/code/d08/d08s14.rpy:194
-translate korean d08s14_d1adc5db:
+# game/code/d08/d08s13.rpy:484
+translate korean d08s13_good_cd20e68f:
 
-    # mc "Yes, it would bother me..."
-    mc "맞아, 그랬으면 신경 쓰였을 거야..."
+    # nk "MMMmmmmphh!!!"
+    nk "음음음으으으으음프흐흐!!!"
 
-# game/code/d08/d08s14.rpy:199
-translate korean d08s14_336ce5e2:
+# game/code/d08/d08s13.rpy:486
+translate korean d08s13_good_dadd708b:
 
-    # mc "...But not for the reasons you're thinking of. I'm just not sure it's all it's made out to be."
-    mc "...하지만 네가 생각하는 그런 이유 때문은 아냐. 그 앱은 보이는 게 전부가 아닐 것 같아서 그래."
+    # mc "OH YESSSS"
+    mc "아 이거야"
 
-# game/code/d08/d08s14.rpy:201
-translate korean d08s14_fdf5e0a2:
+# game/code/d08/d08s13.rpy:489
+translate korean d08s13_good_ab357c82:
 
-    # mc "... but not for the reasons you're thinking of. I'm just not sure it's safe."
-    mc "... 하지만 네가 생각하는 그런 이유 때문은 아냐. 그 앱이 안전한지 모르겠어서 그래."
+    # nk "(gulp)"
+    nk "(꿀꺽)"
 
-# game/code/d08/d08s14.rpy:202
-translate korean d08s14_4871923e:
+# game/code/d08/d08s13.rpy:492
+translate korean d08s13_good_ab357c82_1:
 
-    # lc "What do you mean?"
-    lc "무슨 말이야?"
+    # nk "(gulp)"
+    nk "(꿀꺽)"
 
-# game/code/d08/d08s14.rpy:203
-translate korean d08s14_813903a4:
+# game/code/d08/d08s13.rpy:495
+translate korean d08s13_good_ab357c82_2:
 
-    # mc "I don't know. I just get that feeling."
-    mc "나도 모르겠어. 하지만 그냥 느낌이 그래서."
+    # nk "(gulp)"
+    nk "(꿀꺽)"
 
-# game/code/d08/d08s14.rpy:206
-translate korean d08s14_f8edf044:
+# game/code/d08/d08s13.rpy:501
+translate korean d08s13_good_a39054f1:
 
-    # lc "But you played that game to get to the Party?"
-    lc "그런데 넌 파티에 가려고 그 게임을 했잖아?"
+    # mc "Damn that felt good."
+    mc "젠장 정말 좋았어요."
 
-# game/code/d08/d08s14.rpy:207
-translate korean d08s14_d607285a:
+# game/code/d08/d08s13.rpy:502
+translate korean d08s13_good_77c7f2a3:
 
-    # mc "Yes, but...{w} well, some friends of mine said you would be there."
-    mc "맞아, 하지만...{w} 글쎄, 내 친구 몇 명이 네가 그 파티에 올 거라고 했어."
+    # nk "You're telling me."
+    nk "말도 마, 진짜 좋았어."
 
-# game/code/d08/d08s14.rpy:208
-translate korean d08s14_afbdb479:
+# game/code/d08/d08s13.rpy:504
+translate korean d08s13_good_af6eb2f7:
 
-    # lc "And you've played that game after the Party? Please, be honest with me."
-    lc "그럼 파티가 끝난 뒤에도 그 게임을 했어? 부탁이야, 정직하게 말해 줘."
+    # nk "Wait? What about my date?"
+    nk "잠깐? 내 상대는?"
 
-# game/code/d08/d08s14.rpy:211
-translate korean d08s14_2b35b6fe:
+# game/code/d08/d08s13.rpy:506
+translate korean d08s13_good_ca232e4f:
 
-    # mc "..."
-    mc "..."
+    # mc "You don't get to see her tonight."
+    mc "오늘 밤에 볼 수는 없어요."
 
-# game/code/d08/d08s14.rpy:214
-translate korean d08s14_9d6c41d4:
+# game/code/d08/d08s13.rpy:509
+translate korean d08s13_good_073b2c04:
 
-    # mc "Yes.{w} Do you hate me?"
-    mc "했었어.{w} 내가 싫어?"
+    # nk "No, I mean. You came; I came; but she didn't..."
+    nk "아니, 내 말은. 너도 쌌고, 나도 갔어, 그런데 걘 못..."
 
-# game/code/d08/d08s14.rpy:217
-translate korean d08s14_8e1e0071:
+# game/code/d08/d08s13.rpy:510
+translate korean d08s13_good_a6c45db0:
 
-    # lc "No! That's what I'm saying. I want you to tell me about that side of your life like you would anything else."
-    lc "아냐! 내가 말하고 있는 게 그거야. 네 삶의 여러 일들처럼 그 일도 나한테 말해 주면 좋겠어."
+    # mc "Maybe next time. She is very satisfied for now."
+    mc "아마 다음에요. 지금은 엄청 만족한 모양이네요."
 
-# game/code/d08/d08s14.rpy:220
-translate korean d08s14_873c76f5:
+# game/code/d08/d08s13.rpy:511
+translate korean d08s13_good_38370fbd:
 
-    # mc "This is weird...{w} Is this some sort of test or a trap or something?"
-    mc "이상한데...{w} 이거 무슨 시험이나 함정이나 그런 거야?"
+    # nk "Oh, okay.{w} It was lovely meeting you!"
+    nk "아, 좋아.{w} 만나서 정말 즐거웠어!"
 
-# game/code/d08/d08s14.rpy:222
-translate korean d08s14_816ea7d3:
+# game/code/d08/d08s13.rpy:514
+translate korean d08s13_good_90e17638:
 
-    # mct "Crap! Did I say that out loud?"
-    mct "썩을! 내가 방금 입 밖으로 말한 거야?"
+    # mc "Alright, I guess I can remove your bindings and blindfold now."
+    mc "좋아요, 이제 묶은 것도 풀고 안대도 벗겨 줄게요."
 
-# game/code/d08/d08s14.rpy:225
-translate korean d08s14_d7bc24e6:
+# game/code/d08/d08s13.rpy:517
+translate korean d08s13_good_41836f1c:
 
-    # lc "I just want us to be honest with each other. I don't want you to feel like you need to hide things from me, or run around behind my back."
-    lc "그저 우리가 서로에게 정직했으면 해서 그래. 난 네가 나한테 뭘 숨기거나 내 몰래 돌아다니며 그런 일을 해야겠다고 생각하게 만들고 싶지 않아."
+    # nk "Aww... do you have to?"
+    nk "어우우... 그래야 돼?"
 
-# game/code/d08/d08s14.rpy:227
-translate korean d08s14_26d6403b:
+# game/code/d08/d08s13.rpy:518
+translate korean d08s13_good_59f0b332:
 
-    # mct "Yep, I had said that out loud."
-    mct "그래, 입 밖으로 말했네."
+    # nk "I want to imagine that she's still here... and maybe she still wants to do things to me."
+    nk "내 상대가 아직 여기에 있다고 상상하고 싶은데... 그리고 내 상대도 여전히 나한테 그런 짓을 하고 싶어 한다고 말이야."
 
-# game/code/d08/d08s14.rpy:230
-translate korean d08s14_085cda0d:
+# game/code/d08/d08s13.rpy:520
+translate korean d08s13_good_5c121301:
 
-    # mc "Okay, okay... just give me a minute."
-    mc "알겠어, 좋아... 잠깐만 시간을 줘."
+    # mc "Dirty girl."
+    mc "음탕하시긴."
 
-# game/code/d08/d08s14.rpy:232
-translate korean d08s14_4e48c7a2:
+# game/code/d08/d08s13.rpy:523
+translate korean d08s13_good_fdeff862:
 
-    # lc "Let's just start with something easy. Tell me something that you did to earn points in that app."
-    lc "그럼 하기 쉬운 이야길 하자. 그 앱에서 점수를 받기 위해서 한 일에 관해서 말해 봐."
+    # nk "Thank you both so much for a wonderful evening."
+    nk "두 사람 다 환상적인 밤을 갖게 해 줘서 고마워."
 
-# game/code/d08/d08s14.rpy:233
-translate korean d08s14_cd60b427:
+# game/code/d08/d08s13.rpy:524
+translate korean d08s13_good_bc666b09:
 
-    # mc "Anything?"
-    mc "뭐든지?"
+    # mc "Anytime."
+    mc "천만에요."
 
-# game/code/d08/d08s14.rpy:234
-translate korean d08s14_d54f21f4:
+# game/code/d08/d08s13.rpy:527
+translate korean d08s13_good_e34099e6:
 
-    # lc "Whatever comes to mind."
-    lc "생각나는 거면 뭐라도."
+    # nk "Hey [mcname]! One last question!"
+    nk "어이 [mcname]! 하나만 묻자!"
 
-# game/code/d08/d08s14.rpy:237
-translate korean d08s14_5e29bc93:
+# game/code/d08/d08s13.rpy:529
+translate korean d08s13_good_12ba8acd:
 
-    # lc "Or maybe you can tell me about one of the events you participated in during that Party last week."
-    lc "그게 아니면 지난주 그 파티에서 네가 참여했던 행사 중 하나를 말해도 돼."
+    # mc "Sure. Go ahead."
+    mc "그럼요. 물어보세요."
 
-# game/code/d08/d08s14.rpy:240
-translate korean d08s14_b3494483:
+# game/code/d08/d08s13.rpy:533
+translate korean d08s13_good_606278d2:
 
-    # mct "Hmmm..."
-    mct "흐으으음..."
+    # nk "Was it Lydia?"
+    nk "리디아였어?"
 
-# game/code/d08/d08s14.rpy:241
-translate korean d08s14_e888fdd1:
+# game/code/d08/d08s13.rpy:535
+translate korean d08s13_good_4cbc3a26:
 
-    # mct "Something small to test her reaction..."
-    mct "리디아의 반응을 확인해 볼 만한 작은 걸로..."
+    # mc "HA!{w} No, no. It definitely wasn't Lydia."
+    mc "하!{w} 아뇨, 아니에요. 확실히 리디아는 아니에요."
 
-# game/code/d08/d08s14.rpy:243
-translate korean d08s14_41f14e35:
+# game/code/d08/d08s13.rpy:537
+translate korean d08s13_good_0965e5ed:
 
-    # mc "Alright, so last week, there was a Fetish Locator cum challenge."
-    mc "좋아, 그래 지난주 말이지, 페티시 로케이터에서 사정에 관한 도전이 있었어."
+    # nk "Damn. Okay. I'll believe you."
+    nk "젠장. 알겠어. 믿는다."
 
-# game/code/d08/d08s14.rpy:244
-translate korean d08s14_d63a9907:
+# game/code/d08/d08s13.rpy:538
+translate korean d08s13_good_7ea6a3fb:
 
-    # lc "A cum challenge? Like, you had to make someone else cum?"
-    lc "사정에 관한 도전? 다른 사람이 사정하게 만들어야 했다는 말이야?"
+    # mc "Have a great night."
+    mc "좋은 저녁 보내세요."
 
-# game/code/d08/d08s14.rpy:246
-translate korean d08s14_cf9df8c9:
+# game/code/d08/d08s13.rpy:541
+translate korean d08s13_good_02356c2b:
 
-    # mc "No... well, if you were a girl, I guess. But it was just about taking pictures of male spoo."
-    mc "아니... 음, 여자라면 그랬겠지. 하지만 그냥 남자의 좆물을 사진으로 찍는 거였어."
+    # nk "You too!"
+    nk "너도!"
 
-# game/code/d08/d08s14.rpy:247
-translate korean d08s14_457f534c:
+# game/code/d08/d08s13.rpy:551
+translate korean d08s13_good_17a3ec1f:
 
-    # lc "Oh, ew, but okay."
-    lc "아, 으웩, 그래도 계속해."
+    # fl "You got [d08s13_points] points!"
+    fl "[d08s13_points]점을 받으셨습니다!"
 
-# game/code/d08/d08s14.rpy:248
-translate korean d08s14_24e7c60c:
+# game/code/d08/d08s13.rpy:555
+translate korean d08s13_good_43610b8c:
 
-    # mc "Like this one girl that I know... she gave head to a guy and had him cum on her so she could take a picture of it."
-    mc "내가 아는 한 여자애는... 걘 어떤 남자애 물건을 빨아 줬고 자기 몸에 싸게 해서 그 사진을 찍었지."
+    # mct "Again points without any photos sent..."
+    mct "사진을 보내지도 않았는데 또 점수를 받았네..."
 
-# game/code/d08/d08s14.rpy:251
-translate korean d08s14_500dc95c:
+# game/code/d08/d08s13.rpy:557
+translate korean d08s13_good_6ca743fc:
 
-    # lc "She told you that?"
-    lc "걔가 말해 준 거야?"
+    # mct "Wtf? I didn't make any pictures and got points! How is this fucking possible?!"
+    mct "뭐야, 씨발? 사진도 찍지 않았는데 점수를 받았어! 이게 어떻게 가능한 거야?!"
 
-# game/code/d08/d08s14.rpy:252
-translate korean d08s14_59b8a071:
+# game/code/d08/d08s13.rpy:558
+translate korean d08s13_good_bdd863d8:
 
-    # mc "No, no. I just happened to be there."
-    mc "아냐, 그런 건 아니고. 어쩌다 보니 내가 거기에 있었어."
-
-# game/code/d08/d08s14.rpy:254
-translate korean d08s14_59b61d69:
-
-    # lc "Were you the guy?"
-    lc "네가 그 남자애야?"
-
-# game/code/d08/d08s14.rpy:255
-translate korean d08s14_cd8e870f:
-
-    # mc "No. I was just in the room at the time."
-    mc "아니. 그냥 그때 그 장소에 있었어."
-
-# game/code/d08/d08s14.rpy:257
-translate korean d08s14_4264e0fc:
-
-    # lc "Wow. That's something... so what did you do for that day?"
-    lc "와아. 그거 대단한데... 그럼 그날 넌 뭘 했어?"
-
-# game/code/d08/d08s14.rpy:258
-translate korean d08s14_a3b71dbe:
-
-    # mc "Me? I just jerked off."
-    mc "나? 난 그냥 딸 쳤지."
-
-# game/code/d08/d08s14.rpy:260
-translate korean d08s14_405b0b36:
-
-    # lc "That's it?"
-    lc "그걸로 끝이야?"
-
-# game/code/d08/d08s14.rpy:263
-translate korean d08s14_767041f4:
-
-    # mc "Well, yeah. I was trying all day to figure out ways to score points, but didn't come up with anything."
-    mc "음, 응. 하루 종일 점수를 딸 방법을 고민했는데, 뭐 떠오르는 게 없더라구."
-
-# game/code/d08/d08s14.rpy:264
-translate korean d08s14_8aa12f51:
-
-    # mc "Then that evening there was a blitz challenge."
-    mc "그러다 그날 저녁에 신속 도전이 열렸어."
-
-# game/code/d08/d08s14.rpy:265
-translate korean d08s14_f85dfd95:
-
-    # lc "What's that?"
-    lc "그게 뭐야?"
-
-# game/code/d08/d08s14.rpy:266
-translate korean d08s14_3ea7a42e:
-
-    # mc "It was a timed event... everyone had 69 seconds to take a picture of some jizz."
-    mc "시간 제한 행사인데... 모든 사용자에게 좆물 사진을 찍을 69초가 주어졌지."
-
-# game/code/d08/d08s14.rpy:269
-translate korean d08s14_eb1ad691:
-
-    # lc "So you just dropped trow and jerked off in 69 seconds?"
-    lc "그래서 그냥 바지 내리고 69초 만에 딸을 친 거야?"
-
-# game/code/d08/d08s14.rpy:270
-translate korean d08s14_b156be0f:
-
-    # mc "Kinda. I didn't cum fast enough to win the challenge."
-    mc "그런 거지. 그 도전에서 이길 정도로 빨리 싸진 못했지만."
-
-# game/code/d08/d08s14.rpy:271
-translate korean d08s14_b64fa191:
-
-    # lc "But you got some points, right?"
-    lc "그래도 점수는 받았지?"
-
-# game/code/d08/d08s14.rpy:276
-translate korean d08s14_4984e080:
-
-    # mc "No... I couldn't think of anything to get hard."
-    mc "아니... 다시 설 만한 걸 떠올릴 수가 없어서."
-
-# game/code/d08/d08s14.rpy:281
-translate korean d08s14_d754e274:
-
-    # mc "Yeah, I got a few points cumming on my desk."
-    mc "응, 책상 위에 싸서 몇 점 받았어."
-
-# game/code/d08/d08s14.rpy:282
-translate korean d08s14_56a345a8:
-
-    # lc "On your desk?"
-    lc "책상 위에?"
-
-# game/code/d08/d08s14.rpy:283
-translate korean d08s14_e5dbfb6e:
-
-    # mc "I cleaned up afterwards."
-    mc "끝나고 닦았어."
-
-# game/code/d08/d08s14.rpy:284
-translate korean d08s14_71898acb:
-
-    # lc "What were you thinking about?"
-    lc "무슨 생각을 하면서 했어?"
-
-# game/code/d08/d08s14.rpy:288
-translate korean d08s14_d36d79bf:
-
-    # mc "Promise not to be upset with me?"
-    mc "화내지 않겠다고 약속할 수 있어?"
-
-# game/code/d08/d08s14.rpy:289
-translate korean d08s14_f87ef98f:
-
-    # lc "What? Why would I be upset?"
-    lc "왜? 내가 화낼 이유라도 있는 거야?"
-
-# game/code/d08/d08s14.rpy:291
-translate korean d08s14_c533e989:
-
-    # mc "Well... I was thinking about you."
-    mc "음... 널 생각하고 있었어."
-
-# game/code/d08/d08s14.rpy:294
-translate korean d08s14_452e51d3:
-
-    # lc "You didn't even know me yet!"
-    lc "그땐 나를 알지도 못했잖아!"
-
-# game/code/d08/d08s14.rpy:295
-translate korean d08s14_b11e0ada:
-
-    # mc "True, but I had seen you around campus."
-    mc "맞아, 그런데 교내에서 널 보긴 했었어."
-
-# game/code/d08/d08s14.rpy:296
-translate korean d08s14_b5b999e7:
-
-    # lc "Well, I appreciate your honesty."
-    lc "흠, 정직한 건 고마워."
-
-# game/code/d08/d08s14.rpy:299
-translate korean d08s14_b14815c5:
-
-    # mc "I'm sorry... does that freak you out?"
-    mc "미안... 소름 돋지?"
-
-# game/code/d08/d08s14.rpy:301
-translate korean d08s14_8aecd598:
-
-    # lc "No, no. I'm sure you're not the first one, but it makes me more certain that you need physical satisfaction somewhere else."
-    lc "아냐, 괜찮아. 네가 처음도 아닐 테니까. 그래도 그 이야기를 들으니 네가 다른 데서 육체적 만족을 얻을 필요가 있다는 점이 더 분명해지네."
-
-# game/code/d08/d08s14.rpy:305
-translate korean d08s14_9fa8cf19:
-
-    # mc "Earlier that day I happened to see a couple doing the challenge."
-    mc "그날 일찍 그 도전을 하는 커플을 우연히 봤어."
-
-# game/code/d08/d08s14.rpy:306
-translate korean d08s14_25c22dc5:
-
-    # lc "You mean that girl who got cum on her tits?"
-    lc "자기 가슴에 싸게 했다는 그 여자애 말하는 거야?"
-
-# game/code/d08/d08s14.rpy:308
-translate korean d08s14_bf84cef9:
-
-    # mc "Um, no. A different couple. She gave this guy a handjob during class."
-    mc "음, 아니. 다른 커플이야. 수업 중에 남친한테 딸을 쳐 줬거든."
-
-# game/code/d08/d08s14.rpy:310
-translate korean d08s14_c8d4294b:
-
-    # lc "Oh, Min told me about that."
-    lc "아, 민이 나한테 말해 줬어."
-
-# game/code/d08/d08s14.rpy:313
-translate korean d08s14_63a46a74:
-
-    # lc "Wait... you jerked off thinking about Min & Antony?"
-    lc "잠깐만... 민이랑 앤토니 생각하면서 딸 친 거야?"
-
-# game/code/d08/d08s14.rpy:316
-translate korean d08s14_4f2543b0:
-
-    # mc "Not about them specifically... just about the thing they did."
-    mc "특별히 그 둘을 생각한 건 아니고... 그냥 걔들이 한 걸 생각했어."
-
-# game/code/d08/d08s14.rpy:317
-translate korean d08s14_8f0029d8:
-
-    # lc "Uh huh. Sure."
-    lc "어 허. 그래."
-
-# game/code/d08/d08s14.rpy:318
-translate korean d08s14_aea48dd1:
-
-    # mc "You wanted to know, so I told you."
-    mc "알고 싶어 해서, 말한 거야."
-
-# game/code/d08/d08s14.rpy:320
-translate korean d08s14_b1af4c2c:
-
-    # lc "You're right. I appreciate your honesty, even if you jerk off thinking about my best friend."
-    lc "네 말이 맞아. 정직한 건 고마워, 내 절친을 생각하면서 쳤다고 해도."
-
-# game/code/d08/d08s14.rpy:324
-translate korean d08s14_de7e848d:
-
-    # mc "Well, I was thinking about those people I saw in the toilet earlier that day."
-    mc "음, 그날 화장실에서 봤던 사람들을 생각했어."
-
-# game/code/d08/d08s14.rpy:325
-translate korean d08s14_ff765414:
-
-    # lc "Who?"
-    lc "누군데?"
-
-# game/code/d08/d08s14.rpy:327
-translate korean d08s14_27bd37c8:
-
-    # mc "I don't want to tell you their names."
-    mc "이름까진 말하면 안 될 것 같아."
-
-# game/code/d08/d08s14.rpy:330
-translate korean d08s14_6aa8a93b:
-
-    # lc "No, I mean, what people in the toilet?"
-    lc "아니, 내 말은 화장실에서 누구를 봤다는 거야?"
-
-# game/code/d08/d08s14.rpy:331
-translate korean d08s14_91395c54:
-
-    # mc "Oh! The blowjob that I was telling you about a minute ago."
-    mc "맞다! 아까 말했던 블로우잡을 했던 걔들이야."
-
-# game/code/d08/d08s14.rpy:332
-translate korean d08s14_8ba08faa:
-
-    # lc "The one who came on her tits?"
-    lc "여자애 가슴에 쌌다는?"
-
-# game/code/d08/d08s14.rpy:335
-translate korean d08s14_78b77d9c:
-
-    # mc "Yeah. That happened in the toilet. I was just remembering that."
-    mc "맞아. 화장실에서 있었던 일이야. 그 광경을 떠올리며 한 거고."
-
-# game/code/d08/d08s14.rpy:340
-translate korean d08s14_5c3e1aa3:
-
-    # mc "Yeah, I got some points."
-    mc "응, 점수를 받았지."
-
-# game/code/d08/d08s14.rpy:341
-translate korean d08s14_0e3db184:
-
-    # lc "So... tell me how."
-    lc "그럼... 어떻게 받은 건지 말해 줘."
-
-# game/code/d08/d08s14.rpy:342
-translate korean d08s14_2987695c:
-
-    # mc "Okay, but you gotta understand, I'm trusting you on this."
-    mc "좋아, 그런데 이걸 말하는 건 정말 널 믿기 때문이야."
-
-# game/code/d08/d08s14.rpy:345
-translate korean d08s14_6cd5c564:
-
-    # lc "I promise not to tell anyone else about it."
-    lc "아무한테도 안 말하겠다고 약속해."
-
-# game/code/d08/d08s14.rpy:346
-translate korean d08s14_3e09330c:
-
-    # mc "Not even Min?"
-    mc "민한테도?"
-
-# game/code/d08/d08s14.rpy:349
-translate korean d08s14_4addd406:
-
-    # lc "Why, does it involve Min?"
-    lc "왜, 민도 연관된 거야?"
-
-# game/code/d08/d08s14.rpy:350
-translate korean d08s14_9ad619e5:
-
-    # mc "No! I just know that you two tell each other everything."
-    mc "아니! 너희 둘은 모든 걸 이야기하잖아."
-
-# game/code/d08/d08s14.rpy:351
-translate korean d08s14_a7d85d7e:
-
-    # lc "Okay, not even Min."
-    lc "좋아, 민한테도 말 안 할게."
-
-# game/code/d08/d08s14.rpy:354
-translate korean d08s14_076fc7e6:
-
-    # mc "So, that evening I was hanging out with a friend of mine and watching a movie."
-    mc "그래서, 그날 저녁에 나는 내 친구 중 한 명이랑 같이 시간을 보냈어. 영화를 봤지."
-
-# game/code/d08/d08s14.rpy:355
-translate korean d08s14_678b7b83:
-
-    # lc "Male friend or female friend?"
-    lc "남자인 친구 아니면 여자인 친구?"
-
-# game/code/d08/d08s14.rpy:356
-translate korean d08s14_e9708151:
-
-    # mc "Female friend. It was a terrific movie, but she fell asleep anyway."
-    mc "여자인 친구. 훌륭한 영화였는데, 어쨌든 걘 잠에 들었어."
-
-# game/code/d08/d08s14.rpy:359
-translate korean d08s14_8a81a357:
-
-    # lc "Oh, really?"
-    lc "오, 정말?"
-
-# game/code/d08/d08s14.rpy:360
-translate korean d08s14_d94287a8:
-
-    # mc "Yeah... why?"
-    mc "응... 왜 그래?"
-
-# game/code/d08/d08s14.rpy:361
-translate korean d08s14_005fab60:
-
-    # lc "Tell you in a minute. Please continue."
-    lc "좀 있다가 말해 줄게. 부디 계속해."
-
-# game/code/d08/d08s14.rpy:363
-translate korean d08s14_39cfc677:
-
-    # mc "So, she was sound asleep when the blitz challenge happened."
-    mc "그런데, 걔가 깊게 잠든 사이에 신속 도전이 뜬 거지."
-
-# game/code/d08/d08s14.rpy:365
-translate korean d08s14_56753b50:
-
-    # mc "Ugh, I can't believe I'm telling anyone this."
-    mc "어흐, 누구한테 이걸 말하고 있다니 믿을 수가 없다."
-
-# game/code/d08/d08s14.rpy:367
-translate korean d08s14_ec654f3d:
-
-    # lc "You can trust me. What did you do to her?"
-    lc "난 믿어도 돼. 걔한테 뭘 했는데?"
-
-# game/code/d08/d08s14.rpy:368
-translate korean d08s14_a34542d9:
-
-    # mc "What? Nothing. No, I just jerked off in the same room while she was sleeping."
-    mc "했냐고? 아무것도. 그러니까, 걔가 자는 동안 같은 방에서 혼자 딸을 쳤을 뿐이야."
-
-# game/code/d08/d08s14.rpy:371
-translate korean d08s14_1a41a6fa:
-
-    # lc "You didn't fuck her mouth or use her hand to jerk you off or anything like that?"
-    lc "걔 입에 박거나 걔 손으로 딸딸이를 쳤다거나 그런 건 안 했고?"
-
-# game/code/d08/d08s14.rpy:372
-translate korean d08s14_391e2685:
-
-    # mc "What?! No!"
-    mc "뭐어?! 안 했어!"
-
-# game/code/d08/d08s14.rpy:373
-translate korean d08s14_d3f383f0:
-
-    # lc "I'm sorry. Of course you wouldn't ever do anything like that."
-    lc "미안. 물론 넌 그런 짓을 할 사람이 아니지."
-
-# game/code/d08/d08s14.rpy:374
-translate korean d08s14_5babdc3a:
-
-    # mc "Why would you even say that?"
-    mc "그런 말은 왜 한 거야?"
-
-# game/code/d08/d08s14.rpy:377
-translate korean d08s14_adae36dd:
-
-    # lc "Okay, it's my turn to tell you a secret."
-    lc "좋아, 이제 내가 비밀을 말할 차례네."
-
-# game/code/d08/d08s14.rpy:378
-translate korean d08s14_a49ed4f8:
-
-    # mc "Okay."
-    mc "좋아."
-
-# game/code/d08/d08s14.rpy:379
-translate korean d08s14_3bed173e:
-
-    # lc "You know that \"sleep sex\" porn?"
-    lc "\"수면 성교\" 포르노 알아?"
-
-# game/code/d08/d08s14.rpy:382
-translate korean d08s14_dd29bdce:
-
-    # mc "Um, yeah. Where guys have sex with their girlfriends or whatever while the girl pretends to be asleep?"
-    mc "음, 응. 여자 친구가 자는 척하는 동안 남자 친구가 성교하는 거지?"
-
-# game/code/d08/d08s14.rpy:383
-translate korean d08s14_10bdbab7:
-
-    # lc "Exactly."
-    lc "정확해."
-
-# game/code/d08/d08s14.rpy:386
-translate korean d08s14_c42b05ac:
-
-    # mc "And?"
-    mc "그런데?"
-
-# game/code/d08/d08s14.rpy:389
-translate korean d08s14_11f54918:
-
-    # lc "Well... that's kinda hot."
-    lc "음... 그게 은근히 야하게 느껴지더라."
-
-# game/code/d08/d08s14.rpy:391
-translate korean d08s14_80f46570:
-
-    # lc "I mean, I wouldn't want anyone to do that to me, but just the idea of it... the fantasy... ya'know?"
-    lc "내 말은, 누가 실제로 나한테 그렇게 하길 바라는 건 아니지만, 그런 생각만으로... 그 환상... 그런 거 있잖아?"
-
-# game/code/d08/d08s14.rpy:392
-translate korean d08s14_da3faa75:
-
-    # mc "Wait, you watch porn?"
-    mc "잠깐, 너 포르노 보는 거야?"
-
-# game/code/d08/d08s14.rpy:395
-translate korean d08s14_bbf6940f:
-
-    # lc "Um... maybe?"
-    lc "음... 아마?"
-
-# game/code/d08/d08s14.rpy:396
-translate korean d08s14_d8990863:
-
-    # mc "I thought we were being honest with each other here."
-    mc "이 대화에서 우리 서로에게 정직하기로 했던 거 같은데."
-
-# game/code/d08/d08s14.rpy:397
-translate korean d08s14_eca8a51b:
-
-    # lc "Okay, yes. I watch porn. I don't know what other people do with it, but I like to watch it sometimes."
-    lc "좋아, 그래. 나 포르노 봐. 다른 사람들은 어떤지 모르지만, 가끔 보고 싶어져."
-
-# game/code/d08/d08s14.rpy:400
-translate korean d08s14_1c14b8b5:
-
-    # mc "Do you mind if I ask?"
-    mc "뭐 하나 물어봐도 돼?"
-
-# game/code/d08/d08s14.rpy:401
-translate korean d08s14_b9245508:
-
-    # lc "Depends on what you ask."
-    lc "들어보고."
-
-# game/code/d08/d08s14.rpy:402
-translate korean d08s14_4a2886da:
-
-    # mc "Do you jill off watching it?"
-    mc "보면서 만지는 거야?"
-
-# game/code/d08/d08s14.rpy:405
-translate korean d08s14_78d3b0ec:
-
-    # lc "Are you asking me if I masturbate?"
-    lc "내가 자위하냐고 묻는 거야?"
-
-# game/code/d08/d08s14.rpy:406
-translate korean d08s14_6ff565c9:
-
-    # mc "Why not? I just described to you how I jerked off for points."
-    mc "못 물어볼 것도 없잖아? 내가 점수를 따려고 어떻게 딸을 쳤는지도 설명했는데."
-
-# game/code/d08/d08s14.rpy:408
-translate korean d08s14_d5bc542c:
-
-    # lc "Okay, you've got a point there."
-    lc "알겠어, 말이 되네."
-
-# game/code/d08/d08s14.rpy:409
-translate korean d08s14_b7127e8e:
-
-    # lc "Give me a second..."
-    lc "잠깐만..."
-
-# game/code/d08/d08s14.rpy:411
-translate korean d08s14_5a3c258d:
-
-    # lc "I'm not sure how to say this... I've never told anyone before..."
-    lc "어떻게 말해야 할지 모르겠네... 다른 사람한테 말해 본 적이 없는 주제라서..."
-
-# game/code/d08/d08s14.rpy:414
-translate korean d08s14_0bc8d14d:
-
-    # mc "Sorry, sorry. It's okay. You don't have to tell me."
-    mc "미안, 미안. 괜찮아. 나한테 말하지 않아도 돼."
-
-# game/code/d08/d08s14.rpy:416
-translate korean d08s14_9aec71af:
-
-    # mct "But dammit I really really want to know now!"
-    mct "하지만 젠장 난 정말 정말로 지금 알고 싶다고!"
-
-# game/code/d08/d08s14.rpy:419
-translate korean d08s14_2ca7fc59:
-
-    # lc "I've... touched myself, but I don't think I've ever had an orgasm."
-    lc "난... 혼자 만져 본 적은 있지만, 절정에 이른 적은 없는 것 같아."
-
-# game/code/d08/d08s14.rpy:420
-translate korean d08s14_9c755f05:
-
-    # mc "Wow.{w} Thank you for trusting me enough to tell me that."
-    mc "와.{w} 말해 줄 정도로 날 믿어 줘서 고마워."
-
-# game/code/d08/d08s14.rpy:422
-translate korean d08s14_cd9ab661:
-
-    # lc "What do you think?"
-    lc "어떻게 생각해?"
-
-# game/code/d08/d08s14.rpy:425
-translate korean d08s14_4f6e4de0:
-
-    # mc "I mean, if you don't think you've ever had an orgasm... you probably haven't."
-    mc "그러니까, 절정을 느꼈는지 확신이 안 든다면... 아마 느끼지 못한 거겠지."
-
-# game/code/d08/d08s14.rpy:426
-translate korean d08s14_99a0ebc8:
-
-    # lc "Do you think less of me?"
-    lc "나한테 정떨어져?"
-
-# game/code/d08/d08s14.rpy:429
-translate korean d08s14_bb021530:
-
-    # mc "Not in the slightest. If anything I lo...{w} I like you even more."
-    mc "전혀. 오히려 난 널 사...{w} 더 좋아하게 됐어."
-
-# game/code/d08/d08s14.rpy:430
-translate korean d08s14_39489d75:
-
-    # lc "What does that mean?"
-    lc "무슨 의미야?"
-
-# game/code/d08/d08s14.rpy:432
-translate korean d08s14_d5f79f88:
-
-    # mc "I mean, that must have been really difficult to admit. I'm really honored that you feel safe enough to tell me that."
-    mc "그러니까 분명히 인정하기 어려웠을 거잖아. 그런데도 나한테 말했다는 건 날 믿을 만한 사람이라고 생각했다는 거니까 정말 영광인 거지."
-
-# game/code/d08/d08s14.rpy:434
-translate korean d08s14_1ea58e63:
-
-    # lc "Yeah. I guess so."
-    lc "맞아. 그렇네."
-
-# game/code/d08/d08s14.rpy:437
-translate korean d08s14_5eed6bad:
-
-    # lc "Can you tell me something else? Maybe not Fetish Locator stuff, just about you."
-    lc "다른 것도 말해 줄 수 있어? 페티시 로케이터에 관한 게 아니라도, 너에 관해서 말이야."
-
-# game/code/d08/d08s14.rpy:438
-translate korean d08s14_6470cf44:
-
-    # mc "Like sex stuff, or can it be anything."
-    mc "성적인 이야기? 아니면 아무 이야기나 해도 돼?"
-
-# game/code/d08/d08s14.rpy:441
-translate korean d08s14_08672ae2:
-
-    # lc "It could be anything, but I'd like to hear the sex stuff."
-    lc "뭐든 괜찮지만, 그래도 성적인 이야기를 듣고 싶어."
-
-# game/code/d08/d08s14.rpy:444
-translate korean d08s14_727d5898:
-
-    # mc "Huh. Give me a minute..."
-    mc "엉. 잠깐만..."
-
-# game/code/d08/d08s14.rpy:446
-translate korean d08s14_8330deb6:
-
-    # mct "What the hell can I say?"
-    mct "씨발 뭘 말하지?"
-
-# game/code/d08/d08s14.rpy:449
-translate korean d08s14_b9b9c494:
-
-    # mc "Okay, so I met Karen during Freshmen orientation..."
-    mc "좋아, 그러니까 캐런은 신입생 오리엔테이션 때 만났어..."
-
-# game/code/d08/d08s14.rpy:452
-translate korean d08s14_89bf14e6:
-
-    # lc "Go on!"
-    lc "계속해!"
+    # mct "This app is getting creepy..."
+    mct "이 앱은 갈수록 소름 돋아..."
 
 translate korean strings:
 
-    # game/code/d08/d08s14.rpy:179
-    old "Umm... No..."
-    new "으으음... 아니다..."
+    # game/code/d08/d08s13.rpy:145
+    old "Well, I guess I would be a dad"
+    new "흠, 아버지가 될 거라고 생각한다"
 
-    # game/code/d08/d08s14.rpy:179
-    old "Yes, but..."
-    new "그렇다, 하지만..."
+    # game/code/d08/d08s13.rpy:145
+    old "We would have to decide what to do about that"
+    new "어떻게 할지 함께 결정해야 한다"
 
